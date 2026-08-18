@@ -1,0 +1,96 @@
+[
+  {
+    "dataset": "SmartHR",
+    "mode": "heuristic",
+    "n_ok": 100,
+    "n_errors": 0,
+    "elapsed_sec": 80.75,
+    "confusion_matrix_binary": {
+      "labels": [
+        "ATS",
+        "Non-ATS"
+      ],
+      "matrix": {
+        "ATS": {
+          "ATS": 16,
+          "Non-ATS": 34
+        },
+        "Non-ATS": {
+          "ATS": 3,
+          "Non-ATS": 47
+        }
+      },
+      "counts": {
+        "tp": 16,
+        "tn": 47,
+        "fp": 3,
+        "fn": 34,
+        "n": 100
+      },
+      "metrics": {
+        "accuracy": 0.63,
+        "precision_ats": 0.8421,
+        "recall_ats": 0.32,
+        "f1_ats": 0.4638,
+        "specificity_non_ats": 0.94
+      }
+    },
+    "verdict_by_true_label": {
+      "ATS": {
+        "ATS": 16,
+        "BORDERLINE": 28,
+        "NOT_ATS": 6
+      },
+      "Non-ATS": {
+        "BORDERLINE": 36,
+        "NOT_ATS": 11,
+        "ATS": 3
+      }
+    }
+  },
+  {
+    "dataset": "HuggingFace-Resume-PDFs",
+    "mode": "heuristic",
+    "n_ok": 100,
+    "n_errors": 0,
+    "elapsed_sec": 64.73,
+    "confusion_matrix_binary": {
+      "labels": [
+        "ATS",
+        "Non-ATS"
+      ],
+      "matrix": {
+        "ATS": {
+          "ATS": 50,
+          "Non-ATS": 0
+        },
+        "Non-ATS": {
+          "ATS": 0,
+          "Non-ATS": 50
+        }
+      },
+      "counts": {
+        "tp": 50,
+        "tn": 50,
+        "fp": 0,
+        "fn": 0,
+        "n": 100
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision_ats": 1.0,
+        "recall_ats": 1.0,
+        "f1_ats": 1.0,
+        "specificity_non_ats": 1.0
+      }
+    },
+    "verdict_by_true_label": {
+      "ATS": {
+        "ATS": 50
+      },
+      "Non-ATS": {
+        "NOT_ATS": 50
+      }
+    }
+  }
+]

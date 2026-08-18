@@ -1,0 +1,1621 @@
+[
+  {
+    "file": "ats_01_cv__1222_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 5,
+    "reading_order_score": 0.9821,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects"
+    ]
+  },
+  {
+    "file": "ats_02_cv__101_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 3,
+    "is_scanned": false,
+    "font_count": 4,
+    "reading_order_score": 0.95,
+    "section_headers_found": [
+      "Education",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_03_cv__2256_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 2,
+    "is_scanned": false,
+    "font_count": 6,
+    "reading_order_score": 0.9896,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills"
+    ]
+  },
+  {
+    "file": "ats_04_cv__4699_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 1,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_05_cv__1178_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 5,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Education"
+    ]
+  },
+  {
+    "file": "ats_06_cv__1820_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 1,
+    "is_scanned": false,
+    "font_count": 4,
+    "reading_order_score": 0.9924,
+    "section_headers_found": [
+      "Experience",
+      "Education"
+    ]
+  },
+  {
+    "file": "ats_07_cv__4093_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 6,
+    "reading_order_score": 0.994,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_08_cv__3105_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 1,
+    "is_scanned": false,
+    "font_count": 6,
+    "reading_order_score": 0.9343,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_09_cv__2512_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 6,
+    "reading_order_score": 0.9918,
+    "section_headers_found": [
+      "Experience",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_10_cv__640_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 2,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 0.978,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_11_cv__1337_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 4,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Education",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_12_cv__774_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 1.0,
+    "section_headers_found": []
+  },
+  {
+    "file": "ats_13_cv__499_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 3,
+    "is_scanned": false,
+    "font_count": 4,
+    "reading_order_score": 0.9645,
+    "section_headers_found": [
+      "Experience",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_14_cv__1226_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_15_cv__3154_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_16_cv__2766_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 6,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_17_cv__2978_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 9,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Projects",
+      "Certifications"
+    ]
+  },
+  {
+    "file": "ats_18_cv__4441_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 1,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Summary",
+      "Certifications"
+    ]
+  },
+  {
+    "file": "ats_19_cv__3554_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 9,
+    "reading_order_score": 0.944,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills"
+    ]
+  },
+  {
+    "file": "ats_20_cv__2561_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 5,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_21_cv__506_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 6,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_22_cv__1257_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 4,
+    "reading_order_score": 0.9618,
+    "section_headers_found": [
+      "Experience",
+      "Education"
+    ]
+  },
+  {
+    "file": "ats_23_cv__3711_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 2,
+    "is_scanned": false,
+    "font_count": 8,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_24_cv__1404_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 4,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_25_cv__1842_.pdf",
+    "label": "ATS",
+    "column_count": 2,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 6,
+    "reading_order_score": 0.9735,
+    "section_headers_found": []
+  },
+  {
+    "file": "ats_26_cv__4391_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 1,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_27_cv__2339_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_28_cv__1339_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 4,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Education"
+    ]
+  },
+  {
+    "file": "ats_29_cv__4548_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 1,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_30_cv__1076_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 0.9886,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills"
+    ]
+  },
+  {
+    "file": "ats_31_cv__4175_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 6,
+    "is_scanned": false,
+    "font_count": 4,
+    "reading_order_score": 0.9913,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_32_cv__4681_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 1,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects"
+    ]
+  },
+  {
+    "file": "ats_33_cv__300_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 0.9966,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_34_cv__1205_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 1.0,
+    "section_headers_found": []
+  },
+  {
+    "file": "ats_35_cv__858_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Education",
+      "Skills",
+      "Projects"
+    ]
+  },
+  {
+    "file": "ats_36_cv__961_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Skills"
+    ]
+  },
+  {
+    "file": "ats_37_cv__4524_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 1,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Summary",
+      "Certifications"
+    ]
+  },
+  {
+    "file": "ats_38_cv__3752_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 1,
+    "is_scanned": false,
+    "font_count": 4,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_39_cv__1193_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 1.0,
+    "section_headers_found": []
+  },
+  {
+    "file": "ats_40_cv__4721_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 1,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects"
+    ]
+  },
+  {
+    "file": "ats_41_cv__1046_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 4,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education"
+    ]
+  },
+  {
+    "file": "ats_42_cv__2848_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": true,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 0.9932,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_43_cv__3310_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 1,
+    "is_scanned": false,
+    "font_count": 5,
+    "reading_order_score": 0.9887,
+    "section_headers_found": [
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_44_cv__4401_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 1,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_45_cv__4761_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 1,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_46_cv__1117_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 1,
+    "is_scanned": false,
+    "font_count": 6,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_47_cv__3218_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 1,
+    "is_scanned": false,
+    "font_count": 5,
+    "reading_order_score": 0.9887,
+    "section_headers_found": [
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_48_cv__577_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 8,
+    "reading_order_score": 0.9751,
+    "section_headers_found": [
+      "Experience",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "ats_49_cv__4291_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 1,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Summary",
+      "Certifications"
+    ]
+  },
+  {
+    "file": "ats_50_cv__2236_.pdf",
+    "label": "ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 6,
+    "reading_order_score": 0.9934,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_01_cv__2599_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 3,
+    "is_scanned": false,
+    "font_count": 7,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_02_cv__2220_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 6,
+    "reading_order_score": 0.9941,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects"
+    ]
+  },
+  {
+    "file": "nonats_03_cv__2828_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 1,
+    "is_scanned": true,
+    "font_count": 0,
+    "reading_order_score": 1.0,
+    "section_headers_found": []
+  },
+  {
+    "file": "nonats_04_cv__4236_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 9,
+    "reading_order_score": 0.9926,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_05_cv__1755_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 3,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_06_cv__4751_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 1,
+    "reading_order_score": 0.995,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Certifications"
+    ]
+  },
+  {
+    "file": "nonats_07_cv__3456_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 5,
+    "is_scanned": false,
+    "font_count": 10,
+    "reading_order_score": 0.9964,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_08_cv__1853_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 4,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience"
+    ]
+  },
+  {
+    "file": "nonats_09_cv__2161_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 1,
+    "is_scanned": false,
+    "font_count": 9,
+    "reading_order_score": 0.9846,
+    "section_headers_found": [
+      "Experience",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_10_cv__3013_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 2,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_11_cv__2354_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 0.9861,
+    "section_headers_found": [
+      "Education",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_12_cv__2165_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 7,
+    "reading_order_score": 0.995,
+    "section_headers_found": [
+      "Experience",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_13_cv__1858_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 1,
+    "is_scanned": false,
+    "font_count": 8,
+    "reading_order_score": 0.9946,
+    "section_headers_found": [
+      "Experience",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_14_cv__3952_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 30,
+    "is_scanned": false,
+    "font_count": 6,
+    "reading_order_score": 0.9906,
+    "section_headers_found": [
+      "Experience",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_15_cv__3166_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 2,
+    "reading_order_score": 0.9964,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_16_cv__1653_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 1,
+    "is_scanned": false,
+    "font_count": 7,
+    "reading_order_score": 0.9625,
+    "section_headers_found": [
+      "Experience",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_17_cv__2163_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 8,
+    "reading_order_score": 0.9951,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_18_cv__1239_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 9,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills"
+    ]
+  },
+  {
+    "file": "nonats_19_cv__4336_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 1,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_20_cv__4476_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 2,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_21_cv__2527_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 1,
+    "is_scanned": true,
+    "font_count": 0,
+    "reading_order_score": 1.0,
+    "section_headers_found": []
+  },
+  {
+    "file": "nonats_22_cv__907_.pdf",
+    "label": "Non-ATS",
+    "column_count": 2,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 9,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 0.9493,
+    "section_headers_found": [
+      "Experience"
+    ]
+  },
+  {
+    "file": "nonats_23_cv__4941_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 4,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_24_cv__3862_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 5,
+    "reading_order_score": 0.9931,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_25_cv__4942_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 2,
+    "reading_order_score": 0.9927,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_26_cv__1190_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 20,
+    "is_scanned": false,
+    "font_count": 5,
+    "reading_order_score": 0.994,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Summary",
+      "Certifications"
+    ]
+  },
+  {
+    "file": "nonats_27_cv__4987_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": true,
+    "has_table": true,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 4,
+    "reading_order_score": 0.9924,
+    "section_headers_found": [
+      "Education",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_28_cv__932_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 4,
+    "reading_order_score": 0.9899,
+    "section_headers_found": [
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_29_cv__2685_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 2,
+    "is_scanned": false,
+    "font_count": 8,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_30_cv__3037_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 3,
+    "is_scanned": false,
+    "font_count": 7,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_31_cv__4563_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 1,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_32_cv__741_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 5,
+    "reading_order_score": 0.9894,
+    "section_headers_found": [
+      "Experience",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_33_cv__1278_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 8,
+    "is_scanned": false,
+    "font_count": 4,
+    "reading_order_score": 0.984,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_34_cv__3792_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 5,
+    "is_scanned": false,
+    "font_count": 8,
+    "reading_order_score": 0.988,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_35_cv__4780_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 2,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_36_cv__3289_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 4,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_37_cv__1778_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 2,
+    "is_scanned": false,
+    "font_count": 10,
+    "reading_order_score": 0.9507,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_38_cv__3784_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 1,
+    "is_scanned": false,
+    "font_count": 7,
+    "reading_order_score": 0.9674,
+    "section_headers_found": [
+      "Experience",
+      "Skills",
+      "Projects",
+      "Summary",
+      "Certifications"
+    ]
+  },
+  {
+    "file": "nonats_39_cv__2562_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 8,
+    "is_scanned": false,
+    "font_count": 4,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_40_cv__1514_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 0.9923,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_41_cv__4688_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 1,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills"
+    ]
+  },
+  {
+    "file": "nonats_42_cv__1864_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 6,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Education",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_43_cv__4691_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_44_cv__947_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 313,
+    "is_scanned": false,
+    "font_count": 2,
+    "reading_order_score": 1.0,
+    "section_headers_found": []
+  },
+  {
+    "file": "nonats_45_cv__1702_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 4,
+    "is_scanned": false,
+    "font_count": 6,
+    "reading_order_score": 0.9478,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_46_cv__350_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 4,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_47_cv__2261_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": true,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 5,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_48_cv__4536_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 3,
+    "reading_order_score": 1.0,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills"
+    ]
+  },
+  {
+    "file": "nonats_49_cv__2898_.pdf",
+    "label": "Non-ATS",
+    "column_count": 1,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 0,
+    "is_scanned": false,
+    "font_count": 10,
+    "reading_order_score": 0.9464,
+    "section_headers_found": [
+      "Experience",
+      "Education",
+      "Skills",
+      "Projects",
+      "Summary"
+    ]
+  },
+  {
+    "file": "nonats_50_cv__780_.pdf",
+    "label": "Non-ATS",
+    "column_count": 2,
+    "has_sidebar": false,
+    "has_table": false,
+    "image_count": 3,
+    "is_scanned": false,
+    "font_count": 1,
+    "reading_order_score": 1.0,
+    "section_headers_found": []
+  }
+]

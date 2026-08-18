@@ -1,0 +1,234 @@
+{
+  "threshold": 0.6,
+  "error_cost_ratio": 3.0,
+  "borderline_margin": 0.05,
+  "holdout_provenance": {
+    "smartHR_heuristic_json": "Legacy weighted-model results only \u2014 NOT used in parseability calibration",
+    "hf_heuristic_json": "Legacy weighted-model results only \u2014 NOT used in parseability calibration",
+    "calibration_scripts_used_108_only": [
+      "scripts/audit_parseability_fn.py",
+      "scripts/audit_parseability_fp.py",
+      "scripts/plot_confidence_distribution.py"
+    ],
+    "holdout_valid": true
+  },
+  "per_dataset": [
+    {
+      "dataset": "SmartHR",
+      "threshold": 0.6,
+      "borderline_margin": 0.05,
+      "matrix": {
+        "ATS": {
+          "ATS": 24,
+          "Non-ATS": 26
+        },
+        "Non-ATS": {
+          "ATS": 8,
+          "Non-ATS": 42
+        }
+      },
+      "accuracy": 0.66,
+      "precision": 0.75,
+      "recall": 0.48,
+      "f1": 0.5854,
+      "n": 100,
+      "tp": 24,
+      "tn": 42,
+      "fp": 8,
+      "fn": 26,
+      "errors": 0,
+      "confidence_zone_counts": {
+        "clear_pass": 27,
+        "borderline": 7,
+        "clear_fail": 66
+      },
+      "borderline_fraction": 0.07,
+      "mean_confidence": 0.66
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "threshold": 0.6,
+      "borderline_margin": 0.05,
+      "matrix": {
+        "ATS": {
+          "ATS": 50,
+          "Non-ATS": 0
+        },
+        "Non-ATS": {
+          "ATS": 0,
+          "Non-ATS": 50
+        }
+      },
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "n": 100,
+      "tp": 50,
+      "tn": 50,
+      "fp": 0,
+      "fn": 0,
+      "errors": 0,
+      "confidence_zone_counts": {
+        "clear_pass": 45,
+        "borderline": 5,
+        "clear_fail": 50
+      },
+      "borderline_fraction": 0.05,
+      "mean_confidence": 0.547
+    },
+    {
+      "dataset": "108-CVs",
+      "threshold": 0.6,
+      "borderline_margin": 0.05,
+      "matrix": {
+        "ATS": {
+          "ATS": 34,
+          "Non-ATS": 16
+        },
+        "Non-ATS": {
+          "ATS": 3,
+          "Non-ATS": 54
+        }
+      },
+      "accuracy": 0.8224,
+      "precision": 0.9189,
+      "recall": 0.68,
+      "f1": 0.7816,
+      "n": 107,
+      "tp": 34,
+      "tn": 54,
+      "fp": 3,
+      "fn": 16,
+      "errors": 0,
+      "confidence_zone_counts": {
+        "clear_pass": 30,
+        "borderline": 10,
+        "clear_fail": 67
+      },
+      "borderline_fraction": 0.0935,
+      "mean_confidence": 0.664
+    }
+  ],
+  "combined_holdout": {
+    "dataset": "SmartHR+HF combined",
+    "matrix": {
+      "ATS": {
+        "ATS": 74,
+        "Non-ATS": 26
+      },
+      "Non-ATS": {
+        "ATS": 8,
+        "Non-ATS": 92
+      }
+    },
+    "accuracy": 0.83,
+    "precision": 0.9024,
+    "recall": 0.74,
+    "f1": 0.8132,
+    "n": 200,
+    "tp": 74,
+    "tn": 92,
+    "fp": 8,
+    "fn": 26
+  },
+  "drops_vs_108_cv": {
+    "precision": 0.1689,
+    "recall": 0.2,
+    "f1": 0.1962,
+    "accuracy": 0.1624
+  },
+  "recalibration": {
+    "triggered": true,
+    "reason": "Holdout precision/recall dropped >8 points vs 108-CVs",
+    "drops_vs_108": {
+      "precision": 0.1689,
+      "recall": 0.2,
+      "f1": 0.1962,
+      "accuracy": 0.1624
+    },
+    "combined_sweep": [
+      {
+        "threshold": 0.4,
+        "accuracy": 0.7948,
+        "precision": 0.8372,
+        "recall": 0.72,
+        "f1": 0.7742,
+        "fp": 21,
+        "fn": 42,
+        "weighted_cost": 105.0
+      },
+      {
+        "threshold": 0.45,
+        "accuracy": 0.8013,
+        "precision": 0.8504,
+        "recall": 0.72,
+        "f1": 0.7798,
+        "fp": 19,
+        "fn": 42,
+        "weighted_cost": 99.0
+      },
+      {
+        "threshold": 0.48,
+        "accuracy": 0.8078,
+        "precision": 0.864,
+        "recall": 0.72,
+        "f1": 0.7855,
+        "fp": 17,
+        "fn": 42,
+        "weighted_cost": 93.0
+      },
+      {
+        "threshold": 0.5,
+        "accuracy": 0.8111,
+        "precision": 0.871,
+        "recall": 0.72,
+        "f1": 0.7883,
+        "fp": 16,
+        "fn": 42,
+        "weighted_cost": 90.0
+      },
+      {
+        "threshold": 0.55,
+        "accuracy": 0.8111,
+        "precision": 0.871,
+        "recall": 0.72,
+        "f1": 0.7883,
+        "fp": 16,
+        "fn": 42,
+        "weighted_cost": 90.0
+      },
+      {
+        "threshold": 0.6,
+        "accuracy": 0.8274,
+        "precision": 0.9076,
+        "recall": 0.72,
+        "f1": 0.803,
+        "fp": 11,
+        "fn": 42,
+        "weighted_cost": 75.0
+      },
+      {
+        "threshold": 0.65,
+        "accuracy": 0.785,
+        "precision": 0.9118,
+        "recall": 0.62,
+        "f1": 0.7381,
+        "fp": 9,
+        "fn": 57,
+        "weighted_cost": 84.0
+      },
+      {
+        "threshold": 0.7,
+        "accuracy": 0.6254,
+        "precision": 0.9268,
+        "recall": 0.2533,
+        "f1": 0.3979,
+        "fp": 3,
+        "fn": 112,
+        "weighted_cost": 121.0
+      }
+    ],
+    "recommended_threshold": 0.6
+  }
+}

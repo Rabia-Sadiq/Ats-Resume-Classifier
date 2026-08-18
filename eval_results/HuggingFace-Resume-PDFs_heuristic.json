@@ -1,0 +1,2693 @@
+{
+  "dataset": "HuggingFace-Resume-PDFs",
+  "mode": "heuristic",
+  "n_total": 100,
+  "n_ok": 100,
+  "n_errors": 0,
+  "elapsed_sec": 64.73,
+  "confusion_matrix_binary": {
+    "labels": [
+      "ATS",
+      "Non-ATS"
+    ],
+    "matrix": {
+      "ATS": {
+        "ATS": 50,
+        "Non-ATS": 0
+      },
+      "Non-ATS": {
+        "ATS": 0,
+        "Non-ATS": 50
+      }
+    },
+    "counts": {
+      "tp": 50,
+      "tn": 50,
+      "fp": 0,
+      "fn": 0,
+      "n": 100
+    },
+    "metrics": {
+      "accuracy": 1.0,
+      "precision_ats": 1.0,
+      "recall_ats": 1.0,
+      "f1_ats": 1.0,
+      "specificity_non_ats": 1.0
+    }
+  },
+  "verdict_by_true_label": {
+    "ATS": {
+      "ATS": 50
+    },
+    "Non-ATS": {
+      "NOT_ATS": 50
+    }
+  },
+  "errors": [],
+  "results": [
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_000.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Professional Summary\nTest Automation Manager Architectwith excellent employee development, customer service and analytics skills coupled\nwith more than 11 years of experience. Outstanding knowledge and experience developing strategy and implementing\ntest automation in collaboration with the function"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_001.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Summary\nSkilled and technically qualified Java developer with 7 years of IT industry experience, building web, stand-alone and\nmobile applications.Adept at designing and developing both front-end and back-end systems with on demand\ntechnologies while implementing web services using Java, Spring, Hib"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_002.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Professional Summary\nSeeking a position as an electrical engineer at the management level. Licensed Professional Electrical Engineer with\nover fifteen years of extensive and progressive professional experience in the Mass Transit and Electric Power Utility\nIndustries. Currently serve as a lead engin"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_003.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Skills\nJava, python, caffe, CNN training, embedded software, MAVProxy, ArduPlane, project managementUAVs - Software\nEngineer Operations SpecialistDeveloped sensing payloads for fixed-wing UAVs enabling smarter autonomous control.\nTrained a neural network to process photos during flight and recognize"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_004.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Summary\nAmbitious electrical engineer capable of balancing multiple projects in various stages of completion, including scheduling\nand overseeing the labor assets required to execute a project to code and specification. As a lead discipline engineer, I\nam client facing and adapt well to the constant"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_005.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Summary\nSeasoned Electrical Engineer successful at coordinating diverse projects, improving departmental processes and\nincreasing revenue.Electrical Engineer proficient in power and control engineering. Designs power grids as well as\ncontrol systems for oil and gas industry.Seasoned Electrical Engin"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_006.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Professional Summary\nTo achieve a responsible position that gives me a chance to apply my innovative skills and knowledge. I aim to be a\nvaluable member of the team that works dynamically towards success and growth of organization. Strong Knowledge in\nElectronics and computer Engineering background "
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_007.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Summary\nSecretarial, Receptionist, Customer Service, Office Support, Data Entry Transcriber, 10,000 KS, MSWord 2007,\nMSOffice, Excel, PowerPoint, Outlook, Internet, Paradox. Training and Development, Personnel, EEO Policy and\nProcedures, Travel Foreign and Domestic, Vouchers, Payroll, Upkeep and Mai"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_008.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary",
+          "Certifications"
+        ],
+        "text_extraction_sample": "Summary\nQuality Assurance - Analyst9 years Tandem based testing implementation exposure. Talented in analysis, issue\nresolving and testing new application in HP Nonstop (Tandem).\nSkills\nSoftware\n- BASIC Programming knowledge of C,PATHWAY.Platform Operating system - Nonstop Tandem Guardian OS,\nWINDOW"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_009.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Summary\nHonest, reliable, dependable, hardworking, quick learner, enthusiastic, motivated individual with strong work ethics, who\nis results driven, detail oriented, and well organized with a fervent desire to learn and be part of a professional team\nwhich offers continued opportunities for professi"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_010.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Summary\nA results driven, detail-oriented data professional with a variety of roles in business and technology.\nExperience\nincludes Data Quality Governance across different dimensions within data driven environments. Resourceful, self-starter\nwith a proven track record of effectively working with cr"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_011.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Summary\nObtain a position where I can utilize my Accounting and Financial Concept skills, Customer Service skills, French\nSpeaking skills and Critical Thinking skills to better and improve the growth of the Company.\nHighlights\nExcel, Word and Power Point, Microsoft Outlook, CMS program. Dean s List "
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_012.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Summary\n5 years of professional experience in Manual Testing and Automation Testing of web-based applications with the\npurpose of assuring that software meets the highest standards of quality.\nSkills\nTesting Tools Selenium WebDriver, Selenium Grid, JDBC, Cucumber, JavaScript executer,SQL Developer, "
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_013.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "achieving a Second Upper Class Honors.The units included in the Academic Session (2012 2013) are as follows\nstep closer to success on an international level.The units included in the Academic Session (2013 2014) are as follows\nSummary\nFinancial Accountant specializing in financial planning, reportin"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_014.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "2012 2016,Netezza 7.2, Oracle 11g, AzureDevelopment\nSummary\n7 years of experience as a BI developer with a proven track record in Business Intelligence (BI), Data Warehouse (DWH)\nand Data Analytics related consulting projects.Proven ability to identify business needs and develop valuable solutions t"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_015.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Summary\nof\nSkills\nSAPMicrosoft Office with extensive use of ExcelOracleWord Perfect Office 11Triple PointQuick BooksTen Key by\ntouchSun Accounting Systems\nEducation\nSam Houston State University,Expected in2007 Bachelor of Business Administration Accounting-GPA Accounting\nProfessional Experience\nCinc"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_016.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Summary\nManager, Accountant, Project and Safety Manager Results driven, self motivated professional with solid experience in\nprogram development that profitably promotes occupational health and safety. Recognized for encouraging a culture of\nsafety that minimizes workplace incidents, resulting in co"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_017.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Professional Summary\nRELATED KNOWLEDGE AND SKILLS Advanced knowledge of SQL, MS Excel, machine learning ,tableau , technical\nwriting and data visualization. Ability to work with accuracy and demonstrate consistent results in fast-paced, high\ntransaction work environment.\nExperience\nin managing a tea"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_018.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Professional Summary\nDetail-driven accounting professional experienced in examining and analyzing accounting records, financial statements,\nand financial reports to assess accuracy and compliance with GAAP standards. Personable in managing client\nrelationships and assisting clients to resolve proble"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_019.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Professional Summary\nHighly motivated Sales Associate with extensive customer service and sales experience. Outgoing sales professional\nwith track record of driving increased sales, improving buying experience and elevating company profile with target\nmarket.\nSkills\nOperating Systems Windows, Unix \u00e2"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_020.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Maintainer,2005-2007U.S. Army National Guard City,STATE,Repaired, rework, installed, assembled, adjusted, modified,\nProfessional Summary\nMore than 6 years experience in electronic and mechanical principles. Expertise in trouble shooting electrical circuits and\nproviding necessary maintenance. Have t"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_021.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Professional Summary\nHighly analytical, results-driven accounting specialist who works quickly and accurately under tight deadlines. Extensive\nknowledge of GL Accounting.\nSkills\nMicrosoft Office, Spreadsheets, PowerPoint, Microsoft Access, QuickBooks, Outlook, Capital Program Management\nSystem, Tran"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_022.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Summary\nSenior Software Engineer passionate about creating cutting-edge products for Enterprise level initiatives. Strong work\nethic and dedicated to quality assurance. Adept at working with teams or independently in fast-paced settings. Proactive\nleader with strengths in communication and collabora"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_023.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Professional Summary\nTo achieve a responsible position that gives me a chance to apply my innovative skills and knowledge. I aim to be a\nvaluable member of the team that works dynamically towards success and growth of organization. Strong Knowledge in\nElectronics and computer Engineering background "
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_024.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "applications for various internal departments.Designed and Developed SQL Server 2005 2008 Databases using stored\nSummary\nI am seeking a position wherein I may use my proven development, technical, and analytical skills while having the\nopportunity to continue my learning and diversify my experiences"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_025.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Skills\nJava, python, caffe, CNN training, embedded software, MAVProxy, ArduPlane, project managementUAVs - Software\nEngineer Operations SpecialistDeveloped sensing payloads for fixed-wing UAVs enabling smarter autonomous control.\nTrained a neural network to process photos during flight and recognize"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_026.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Summary\nTo obtain a challenging position in the public accounting field that would enable me to utilize my knowledge of GAAP and\nIFRS, analytical skills, ability to think creatively to find answers, and enthusiasm to learn new things.\nHighlights\nAderant CMS, Excel, Word, QuickBooks, Peachtree, Minit"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_027.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Desktop and Server Support Application Server Technician Offer my Windows Server 2012 2008 R2 2003, Windows XP\nSystems Windows XP 7 8 Desktop Max OS X (10.8, 10.9, 10.10) iO7 8 (mobile and tablet)Windows 2003 2008 Server\nBlackberry AndroidApplications Microsoft Office 2007 2010 Office Mac (2010) Fin"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_028.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "the year 2012-2013.Was a Member of the organizing committee for blood donation camp organized in college by\nProfile\nActively seeking full time opportunities in computer engineering to build a career in engineering industry and to work with\na leading corporate hi-tech environment along with a team of"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_029.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Summary\nQuality-focused Data Entry Clerk experienced in data processing, coding and transcription. Skilled at entering data\nquickly with strong attention to detail and accuracy. Team player with outstanding communication skills and flexibility in\nworking with others.\nSkills\nRequirements DefinitionSt"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_030.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary",
+          "Certifications"
+        ],
+        "text_extraction_sample": "Experience\nd programmeradept at application development, testing and optimization. Excels atUnixapplication development,\nincluding coordinating ground-up planning, programming and implementation for core modules.\nHighlights\nWindows, UNIX, Linux (RedHat, Ubuntu), Java Enterprise EditionProgrammingC C"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_031.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Expected in2002totoB.S. Business AdministrationVirginia Commonwealth University-,GPA 1998-2002 B.S. Electrical\nScienceVirginia Western Community College-,GPA 1997-1998 General Math Science Virginia Western Community\nSummary\nResponsible for technical support of mature electronic products currently in"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_032.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Summary\nISTQB certified QA Test Analyst Payments SME with 8 years of experience in Testing of programs related to Banking\nand Finance (BFS) Payments Domain Proficient with Testing of Multi-tier Web Based applications and Leading Teams\nacross all the phases of Software Testing Life Cycle (STLC). Doma"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_033.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Professional Summary\nI have a proven ability to establish high levels of credibility and positive rapport with partners, senior administrative staff,\nand clientele while maintaining a highly proficient level in in data collection and analysis for tax preparation and program\naudits. I am able to comb"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_034.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Experience\nSoftware Development Intern,11 2016-PresentKion Group Indianapolis,IN,Design, develop and test Android and iOS\napplications.Involving with all phases of mobile app development from initial concept, through design, development,\ntesting and deployment.Work with product managers to clarify f"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_035.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "creating form, exporting to other formats, others.Mac iOS Basic user.Accounting Software Quickbooks Pro 2015 2016\nExecutive Profile\nCapable Accountant successful at managing multiple projects and consistently meeting deadlines under pressure.\nExtensive knowledge of accounting software and processes."
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_036.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Summary\nSkilled in high profile account management knowledgeable in team building, oral and written presentation, and\ninterpersonal communications proven leadership skills in a cross-functional team environment experienced on social\nmedia platforms skilled in Microsoft Office Suite, Salesforce, Goog"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_037.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Profile\nHighly motivated Sales Associate with extensive customer service and sales experience. Outgoing sales professional\nwith track record of driving increased sales, improving buying experience and elevating company profile with target\nmarket.\nSkills\nARDUINO YUN, Rohde Schwartz, Tektronix Logic A"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_038.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "INTERNATIONAL DISTRIBUTION-Accounting ClerkCity,STATE,03 2005-2007Performed accounts receivable functions\nSummary\nAn aspiring CPA with several years of accounting and management experience, who adapts seamlessly to constantly\nevolving accounting processes and technology. Adept at budget forecasting,"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_039.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Summary\nHighly motivated Sales Associate with extensive customer service and sales experience. Outgoing sales professional\nwith track record of driving increased sales, improving buying experience and elevating company profile with target\nmarket.\nHighlights\nGuest servicesInventory control procedures"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_040.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Windows NT 2000 XP VistaWindows 95 98Windows Server 2003 2008MS DOSLinuxOS XDatabasesMS SQL\nProfile\nHighly motivated Sales Associate with extensive customer service and sales experience. Outgoing sales professional\nwith track record of driving increased sales, improving buying experience and elevati"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_041.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary",
+          "Certifications"
+        ],
+        "text_extraction_sample": "Summary\nA business management graduate with significant experience in disability services, human resources and finance\ndepartment seeking to apply my abilities to position in a human resource department. Proven ability to deal with multiple\ntasks efficiently and maintain organization.\nHighlights\nExt"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_042.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "achieving a Second Upper Class Honors.The units included in the Academic Session (2012 2013) are as follows\nstep closer to success on an international level.The units included in the Academic Session (2013 2014) are as follows\nSummary\nFinancial Accountant specializing in financial planning, reportin"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_043.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Professional Profile\nExpert in Functional Testing .6-Year Record of Proven ResultsSenior software QA testerwith full system development life\ncycle experience, including designing, developing and implementing test plans, high level calendar test cases and test\nprocesses \nwith \nattention \nto \ndetail \n"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_044.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Profile\nSkilled, motivated and result-driven Quality Assurance professional with 6 years of experience in the field of Manual and\nAutomation software testing. 3 years of vast experience in developing Keyword Driven framework Hybrid Framework in\nSelenium using Java. Extensive experience in software d"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_045.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Professional Summary\nArdent and intelligent software engineer capable of providing sterling service using my technical prowess, hard working\nnature and interpersonal skills.\nSkills\nJava, C, C , XML, HTML, CSS, JavaScript, Spring MVC, RESTful Web Services, J2EE-JSP, Servlet, JDBC, SQL -\nMySQL, Oracle"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_046.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Assistance, Eclipse, Postman Versioning tools SVN, Git, GitHub Operating Systems Windows 7 8 XP 2008 2012, Ubuntu\nSummary\nDynamic and motivated IT professional with around 15 years of experience as principal software developer having\nexpertise in designing data intensive applications using Spark Eco"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_047.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Professional Summary\nHighly analytical, results-driven accounting specialist who works quickly and accurately under tight deadlines. Extensive\nknowledge of GL Accounting.\nSkills\nMicrosoft Office, Spreadsheets, PowerPoint, Microsoft Access, QuickBooks, Outlook, Capital Program Management\nSystem, Tran"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_048.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Summary\nHands-on experience as a Chief Information Officer and Software Developer. Background includes successfully directing\nall aspects of the software development life cycle. Passion for creating innovative software solutions accompanied by the\nfollowing attributes excellent troubleshooting and a"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\ATS\\resume_049.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary",
+          "Certifications"
+        ],
+        "text_extraction_sample": "Experience\n10 2019to06 2019Data AnalystAngi Homeservices Inc. Rockledge,FL,Built an end to end analytics-based solution for\nanimal shelters to verify optimality of current capacity, with a vision to deliver recommendations to improve animal\noutcomes and health in the future.Created a cloud-based (AW"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_000.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9959,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Skills Professional Summary\nH Java, C, C , XML, HTML, CSS,\nArdent and intelligent software engineer capable of providing sterling service using\nJavaScript, Spring MVC, RESTful Web\nServices, J2EE-JSP, Servlet, JDBC, my technical prowess, hard working nature and interpersonal skills.\nSQL - MySQL, Orac"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_001.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9925,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "98 2000 2003 XP 7 Vista, Mac and technical requirements, preparation of cost analysis and implementation of new MMIS automation system. Also worked on multipl projects such as madicaid and TMHP application enhancements\nSummary\nHighlights\nIT Professional with over 8 years experience of demonstrated s"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_002.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.99,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Certifications"
+        ],
+        "text_extraction_sample": "Analysis and Multistate Tax Compliance Consulting (2011-2012)Analyze business activities performed in multiple states.Prepare an analysis report detailing state\nExperience\nSkills\nd specialized tax professional seeking a contract position in corporate tax accounting that will afford me an opportunity"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_003.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.985,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary",
+          "Certifications"
+        ],
+        "text_extraction_sample": "Highlights Summary\nA detail oriented, efficient accountant that excels in managing multiple tasks in fast paced environments.\nH Account reconciliation A proven track record in meeting deadlines, streamlining processes and promoting a positive work\nenvironment. Articulate communicator known for deliv"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_004.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.99,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Skills Summary\nDedi100 Montgomery St. 10th Floorted Health 100 Montgomery St. 10th Floorre Administrator at improving team\nproductivity, policies, clini100 Montgomery St. 10th Floorl processes, and performance improvement to maintain\nH Information System sustainability, and lowering Readmissions, Le"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_005.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9825,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Skills Summary\nAn accomplished professional with 8 years (which includes 3 years as application\nH Programming Languages SQL,\ndeveloper) of experience in business systems data analytics, with in-depth knowledge of\nPL-SQL, XML, C , Java J2EE,\nbusiness operations, analytics tools and data transformatio"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_006.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9799,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Highlights Summary\nSoftware engineer with 13 years programming experience working on mobile PC games, front- end,\nH Java, JavaScript ES6, Python, and back-end web app development.Loves providing input on product design with an eye toward\nC , Erlang useability and user experience.Comfortable with bot"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_007.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.985,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Server 2003 2008MS\nCore Qualifications Profile\nHighly motivated Sales Associate with extensive customer service and sales experience.\nH Windows NT 2000 XP\nOutgoing sales professional with track record of driving increased sales, improving buying\nVistaWindows 95 98Windows\nexperience and elevating com"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_008.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9875,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Highlights Summary\nTo obtain a challenging and rewarding accounting position that will permit the use of my skills, knowledge\nH SAP AS400 CAMS Microsoft and education to maximize my full potential while developing additional knowledge and abilities\nOffice Suite\nEducation\nSkills\nFriends UniversityWic"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_009.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.99,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Skills Professional Profile\nHighly motivated Sales Associate with extensive customer service and sales experience. Outgoing\nH academic, Accounting I, sales professional with track record of driving increased sales, improving buying experience and\nAccounting, Computerized elevating company profile wi"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_010.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9698,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Highlights Summary\nH R, Matlab, SAS, SAS Demonstrated ability to analyze datasets, draw conclusions, and converse with\nEnterprise, JMP, and professionals from diverse subject areas Diverse, in-depth experience with\nSPSSProficient with Microsoft exploratory data analysis, categorical data analysis an"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_011.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9875,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Skills Summary\nProactive BI Developer Data Analyst with Master s in Computer Science and 7 years of extensive IT experience in\nDesign, Development and Delivering of Business Intelligence solutions in Financial, Utilities and Retail industries.\nH Tableau Desktop, Server,\nExtensive experience working "
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_012.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.995,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Skills Professional Summary\nYoung professional with hands-on experience analyzing data and model structures for large\nH build computers, call center,\ncompanies, including the Telecom industry. Skilled Data Analyst and Business Consultant.\nclosing, computer repair,\nAccomplished in problem solving, ad"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_013.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.99,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Professional Profile\nSkills\nHighly skilled professional with over 10 years experience in written and oral communication organizational and leadership qualities in analytical\nand administrative management training skills and conflict resolution. Energetic, motivated, detail-oriented team player. My g"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_014.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9925,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills"
+        ],
+        "text_extraction_sample": "Skills Experience\nd Data Analyst who responds to shifting business needs and priorities in a systematic and\nH Technical help desk\neffective way. Excels at implementing operational assessments and conducting functional\nexperienceDatabase requirements analysis for businesses of all sized. Committed to"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_015.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9849,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects"
+        ],
+        "text_extraction_sample": "Skills Experience\nH Proficient Technical d Data Analyst with extensive skill in Data Modelling, Analysis, and Reporting\nDocumentation skillsAdapts fast using SSMS, SSRS, Crystal Reports, and CRM applications. Detail-oriented\nto Business RulesAbility to read professional with proficient technical doc"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_016.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9877,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Highlights Summary\nH Microsoft C 7 years of extensive hands on experience of designing, developing and deploying\nn-tier based applications. Previously worked in NetSol Technologies, a CMMI\nLevel 5 assessed company. An experienced of team lead and team player with\nH NETWeb Development\nexcellent commu"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_017.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9825,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Skills Professional Summary\nTo achieve a responsible position that gives me a chance to apply my innovative skills and\nH Guest servicesInventory control\nknowledge. I aim to be a valuable member of the team that works dynamically towards success\nproceduresMerchandising and growth of organization. Str"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_018.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9944,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Skills Summary\nOver Three years of extensive experience as a Front-End UI Developer with solid understanding\nH Programming Languages C,\nof database designing, development and installation of different modules. Professional\nJava, PythonOperating Systems understanding of System development life cycle "
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_019.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.99,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Skills Experience\nElectrical Engineer,11 2017toCurrentGeneral Electric Bakersfield,CA,Assist with the development of custom\nH business development, C , electrical control system panel products used in industrial heater systems in accordance to UL 508A and IEC\n60079 standards.Design of electrical pow"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_020.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.985,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Core Qualifications Professional Summary\nQuality-driven leader successfully led cross-functional teams in operations, maintenance, logistics, and\nH Guest servicesInventory control optimization activities. History of using innovative approached to production efficiency and accuracy,\nincluding trainin"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_021.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.99,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Professional Summary\nSkills\nProactive, performance-driven professional with 10.5 years of experience in IT industry in Investment Banking domain.Proficient in the\nIntegration of various data sources with multiple relational databases like Oracle11g Oracle10g 9i, Sybase into the staging area, Data\nWa"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_022.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9875,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Profile\nCore Qualifications\nHighly motivated Sales Associate with extensive customer service and sales experience. Outgoing sales professional with track record of\ndriving increased sales, improving buying experience and elevating company profile with target market.\nH Expertise in Full project life\n"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_023.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9825,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Skills Professional Summary\nTo achieve a responsible position that gives me a chance to apply my innovative skills and\nH Guest servicesInventory control\nknowledge. I aim to be a valuable member of the team that works dynamically towards success\nproceduresMerchandising and growth of organization. Str"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_024.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9825,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills"
+        ],
+        "text_extraction_sample": "Skills Experience\n01 2007to01 2014SOFTWARE TEST EVALUATOR ,,Tested and Analyzed Systems to provide training of\nH Accounting, administrative, Command, Control, Communications, Computers and Intelligence (C4I) systems to Army personnel at\nmultiple locations.Source Analysis System (ASAS), Battle Comman"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_025.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.99,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Summary\nSkills\nSeasoned Data Architect adept at understanding mandates, developing plans and implementing enterprise-wide solutions. Complex\nproblem-solver with an innovative approach. Ready to bring 1O-plus years of progressive experience and take on a challenging new role with\ngrowth potential.\nH "
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_026.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.99,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Core Qualifications Experience\nSr. Payroll Accountant,04 2017toCurrentBrink s Incorporated Baltimore,MD,Responsible of\nH Analytical reasoning with detail\nmonthly payroll (US, Canada, Mexico) and accrual with ensure accuracy in ledger\norientedComplex problem solving\nentriesResponsible of monthly payr"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_027.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9674,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Highlights Summary\nH Project ManagementTest Software and Web Developer Technically sophisticated software and web development\nDevelopment ExecutionSystems professional, with background in system engineering and networking. Up-to-date system analysis,\nImplementationObject Oriented integration, and de"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_028.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.992,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills"
+        ],
+        "text_extraction_sample": "Skills Experience\nH Web Development, Project Senior Front End Software Web Developer,06 2010to02 2016Motion Recruitment\nLeadership and Management, New York City,NY,Coded conversion-friendly sites for multi-million dollar\nWriting and Communication companies that tripled and quadrupled their online sa"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_029.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9875,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary",
+          "Certifications"
+        ],
+        "text_extraction_sample": "Skills Profile\nSoftware Test Engineer with two years of experience and a recent Computer Information\nH Microsoft Test Management,\nSystems degree. Earned a reputation as a hard worker with a strong work ethic and a team\nJira, VMWare, Test Complete,\nplayer. Regularly volunteer for extra work or helps "
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_030.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.995,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Recipient 2011-20153.9 GPA\nSkills Summary\nDetail oriented and team focused epidemiologist with 8 years of experience working as an\nH Statistical Analysis and Coding\nepidemiologist and statistician for public health agencies.\nSAS, R, SQL, EpiInfoData\nVisualization Tableau, Arc\nGISMicrosoft Suite Exce"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_031.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9875,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Skills Summary\nHuman Resources Professional with 11-year background in SAPHR experience (emphasis on\nH HRIS Software SAP Human\nemployee, organizational, and payroll data), and training. Highly detail-oriented and organized.\nResources Module, Business Advanced analytical and resolution skills. Excell"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_032.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Experience\nSkills\nd in facilitating team efforts and communicating project objectives, parameters, status, and outcome to stakeholders.Strong organization and planning skills, and ability to handle multiple projects effectively.\nd in leading and motivating team members for timely and successful comp"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_033.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.985,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Honors.The units included in the Academic Session (2012 2013) are as follows Managing\ninternational level.The units included in the Academic Session (2013 2014) are as follows\nHighlights Summary\nH Periodic financial reporting Financial Accountant specializing in financial planning, reporting and ana"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_034.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9875,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Highlights Summary\nH JAVA 8, C , Android, Oracle Certified Associate, Java SE 8 Programmer, secured 92 Designing,\nHibernate, C, C , Hadoop, Java developing mobile web apps full-stack developer 3 years of professional\nSwing, Machine Learning J2EE, experience - Intersnhips, full-time jobs Awarded Inte"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_035.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9825,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Skills Professional Summary\nTo achieve a responsible position that gives me a chance to apply my innovative skills and\nH Guest servicesInventory control\nknowledge. I aim to be a valuable member of the team that works dynamically towards success\nproceduresMerchandising and growth of organization. Str"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_036.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.985,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Skills Summary\n5 years of professional experience in Manual Testing and Automation Testing of web-based applications with\nH Testing Tools Selenium the purpose of assuring that software meets the highest standards of quality.\nWebDriver, Selenium Grid, JDBC,\nCucumber, JavaScript Experience\nexecuter,SQ"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_037.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9791,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills"
+        ],
+        "text_extraction_sample": "Skills Education\nH streamline, Asset and TrainingMerrimack CollegeNorth Andover,MAExpected inMay 2014 B.A\nManagement, benchmarking, Mathematics-GPA Mathematics,Expected in B.S Business Administration\nBloomberg, business plans, C , Finance-GPA 3.17Business Administration Finance 3.17 Member of Pi Mu "
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_038.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9875,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Directory, SQL Server 2005Software Developer Engineer II,02 2009-2010WICRESOFT SHANGHAI CO. LTD\nHighlights Summary\nSenior Software Engineer with 6 years in analysis, design, development, testing and implementation of various\nInternet-based applications.\nH 6 years in software\ndevelopment industryStro"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_039.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.985,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills"
+        ],
+        "text_extraction_sample": "2012-2015Hewlett Packard City,STATE,Managed 85M SaaS Information\nDirector, 1997-1998Application Service Providers Sales\nDirector, 1999-2000ResponsibilitiesDrove revenue in new\nHighlights\nExperience\nH 2010 - 2011 Shunra Software, Philadelphia, PADirector,\nSalesResponsibilitiesEstablished sales in hig"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_040.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.985,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Honors.The units included in the Academic Session (2012 2013) are as follows Managing\ninternational level.The units included in the Academic Session (2013 2014) are as follows\nHighlights Summary\nH Periodic financial reporting Financial Accountant specializing in financial planning, reporting and ana"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_041.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9742,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Skills Summary\nH Java 7, Python, Matlab PL Software Developer with overall 3 years of experience in the development of Web\nSQL, MongoDB, MySQL, Enterprise applications using Java, JavaScript, HTML, CSS and J2EE\nSQLiteHTML 5, CSS 3, technologies\nJavaScript, JQuery, Backbone\nExperience\nH js, MVC, Spri"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_042.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.985,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Highlights\nSummary\nH MS OfficeCustomer ServiceMarketing tool developmentOffice Administration\nSkills\nH , Attention to Detail, Confidentiality, Thoroughness, General Math\nTo obtain a position where my business education and administrative and\nH , Financial Software, Reporting\nSkills marketing skills "
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_043.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.99,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Skills Summary\nI am an Automation Developer with a love for troubleshooting and electronics. This passion for automation\nH Systems Engineering Lab Test started at Micro Center in 2017, where I began finding ways to simplify my reports to upper management.\nThese reports took several hours to compile "
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_044.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.995,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Skills Professional Summary\nYoung professional with hands-on experience analyzing data and model structures for large\nH build computers, call center,\ncompanies, including the Telecom industry. Skilled Data Analyst and Business Consultant.\nclosing, computer repair,\nAccomplished in problem solving, ad"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_045.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9799,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Core Qualifications Summary\nResults-focused management professional offering17 yearsof progressive leadership experience. Transforms\nH Chiller RTAA 328 air coolCold high-potential staff into outstanding leaders who demonstrate the creativity and savvy that is critical to financial\nand operational su"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_046.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills"
+        ],
+        "text_extraction_sample": "Resume\nH QUALIFICATIONS Over two years\nexperience of data analysis at Loyola Chicago\nUniversity providing statistical analysis plan\nand generating report, tables, graphs proficient\nin R and SAS\nH Proficient in Microsoft Office, Word, Excel\nand Power Point\nH Ability to effectively organize and manage"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_047.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9799,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Highlights Summary\nSoftware engineer with 13 years programming experience working on mobile PC games, front- end,\nH Java, JavaScript ES6, Python, and back-end web app development.Loves providing input on product design with an eye toward\nC , Erlang useability and user experience.Comfortable with bot"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_048.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9922,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Skills Professional Summary\nH Strong organizationExcellent To obtain a position as a Financial Analyst. Ambitious financial professional with\nattention to detailFlexible team superior analytical and problem solving skills.\nplayerData trendingCritical\nthinkingQuality assuranceUS\nGAAP principlesStrong"
+      },
+      "error": null
+    },
+    {
+      "dataset": "HuggingFace-Resume-PDFs",
+      "path": "HuggingFace-Resume-PDFs\\Non-ATS\\resume_049.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9877,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Highlights Summary\nH Microsoft C 7 years of extensive hands on experience of designing, developing and deploying\nn-tier based applications. Previously worked in NetSol Technologies, a CMMI\nLevel 5 assessed company. An experienced of team lead and team player with\nH NETWeb Development\nexcellent commu"
+      },
+      "error": null
+    }
+  ]
+}

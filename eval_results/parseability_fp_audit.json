@@ -1,0 +1,437 @@
+{
+  "summary": {
+    "non_ats_total": 59,
+    "false_positive_count": 5,
+    "threshold": 0.6,
+    "mean_fp_confidence": 0.783,
+    "mean_fp_threshold_margin": 0.183
+  },
+  "false_positives": [
+    {
+      "filename": "Ali Irtiza_MultiPage Classic Layout not-ats.pdf",
+      "path": "108 CVs\\Non-ATS\\Ali Irtiza_MultiPage Classic Layout not-ats.pdf",
+      "true_label": "Non-ATS",
+      "predicted": "ATS",
+      "structural_confidence": 0.94,
+      "threshold": 0.6,
+      "threshold_margin": 0.34,
+      "margin_label": "comfortable",
+      "soft_gate_scores": {
+        "contact_info": 1.0,
+        "fonts": 1.0,
+        "margins": 0.7,
+        "headings": 1.0,
+        "bullets": 0.85,
+        "anti_spam": 1.0
+      },
+      "soft_gates_narrow": {},
+      "soft_gates_comfortable": {
+        "contact_info": 1.0,
+        "fonts": 1.0,
+        "headings": 1.0,
+        "bullets": 0.85,
+        "anti_spam": 1.0
+      },
+      "hard_gates": [
+        {
+          "gate_id": "file_format",
+          "passed": true,
+          "details": "Text-based PDF with selectable text."
+        },
+        {
+          "gate_id": "layout",
+          "passed": true,
+          "details": "Single-column layout with no sidebar zones."
+        },
+        {
+          "gate_id": "visuals",
+          "passed": true,
+          "details": "No tables, charts, graphics, icons, or photos detected."
+        }
+      ],
+      "failed_hard_gate_ids": [],
+      "hard_gate_raw_features": {
+        "file_format": {
+          "is_scanned": false,
+          "text_sample_len": 2855
+        },
+        "layout": {
+          "column_count": 1,
+          "has_sidebar": false,
+          "has_bbox_multi_column": false
+        },
+        "visuals": {
+          "has_table": false,
+          "max_table_columns": 2,
+          "has_implicit_table": false,
+          "image_count": 0,
+          "significant_image_count": 0,
+          "image_details": []
+        }
+      },
+      "layout_visual_features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_bbox_multi_column": false,
+        "has_table": false,
+        "max_table_columns": 2,
+        "has_implicit_table": false,
+        "image_count": 0,
+        "significant_image_count": 0,
+        "image_details": []
+      }
+    },
+    {
+      "filename": "Dr Hammad Ejaz Khan_Tabular Layout non-ats.pdf",
+      "path": "108 CVs\\Non-ATS\\Dr Hammad Ejaz Khan_Tabular Layout non-ats.pdf",
+      "true_label": "Non-ATS",
+      "predicted": "ATS",
+      "structural_confidence": 0.7,
+      "threshold": 0.6,
+      "threshold_margin": 0.1,
+      "margin_label": "narrow",
+      "soft_gate_scores": {
+        "contact_info": 1.0,
+        "fonts": 0.0,
+        "margins": 1.0,
+        "headings": 1.0,
+        "bullets": 0.0,
+        "anti_spam": 1.0
+      },
+      "soft_gates_narrow": {
+        "fonts": 0.0,
+        "bullets": 0.0
+      },
+      "soft_gates_comfortable": {
+        "contact_info": 1.0,
+        "margins": 1.0,
+        "headings": 1.0,
+        "anti_spam": 1.0
+      },
+      "hard_gates": [
+        {
+          "gate_id": "file_format",
+          "passed": true,
+          "details": "Text-based PDF with selectable text."
+        },
+        {
+          "gate_id": "layout",
+          "passed": true,
+          "details": "Single-column layout with no sidebar zones."
+        },
+        {
+          "gate_id": "visuals",
+          "passed": true,
+          "details": "No tables, charts, graphics, icons, or photos detected."
+        }
+      ],
+      "failed_hard_gate_ids": [],
+      "hard_gate_raw_features": {
+        "file_format": {
+          "is_scanned": false,
+          "text_sample_len": 4000
+        },
+        "layout": {
+          "column_count": 1,
+          "has_sidebar": false,
+          "has_bbox_multi_column": false
+        },
+        "visuals": {
+          "has_table": false,
+          "max_table_columns": 0,
+          "has_implicit_table": true,
+          "image_count": 0,
+          "significant_image_count": 0,
+          "image_details": []
+        }
+      },
+      "layout_visual_features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_bbox_multi_column": false,
+        "has_table": false,
+        "max_table_columns": 0,
+        "has_implicit_table": true,
+        "image_count": 0,
+        "significant_image_count": 0,
+        "image_details": []
+      }
+    },
+    {
+      "filename": "NonATS_06_Occupational_Therapist.pdf",
+      "path": "108 CVs\\Non-ATS\\NonATS_06_Occupational_Therapist.pdf",
+      "true_label": "Non-ATS",
+      "predicted": "ATS",
+      "structural_confidence": 0.628,
+      "threshold": 0.6,
+      "threshold_margin": 0.028,
+      "margin_label": "barely_above",
+      "soft_gate_scores": {
+        "contact_info": 1.0,
+        "fonts": 0.0,
+        "margins": 0.3,
+        "headings": 0.667,
+        "bullets": 1.0,
+        "anti_spam": 1.0
+      },
+      "soft_gates_narrow": {
+        "fonts": 0.0,
+        "margins": 0.3,
+        "headings": 0.667
+      },
+      "soft_gates_comfortable": {
+        "contact_info": 1.0,
+        "bullets": 1.0,
+        "anti_spam": 1.0
+      },
+      "hard_gates": [
+        {
+          "gate_id": "file_format",
+          "passed": true,
+          "details": "Text-based PDF with selectable text."
+        },
+        {
+          "gate_id": "layout",
+          "passed": true,
+          "details": "Single-column layout with no sidebar zones."
+        },
+        {
+          "gate_id": "visuals",
+          "passed": true,
+          "details": "No tables, charts, graphics, icons, or photos detected."
+        }
+      ],
+      "failed_hard_gate_ids": [],
+      "hard_gate_raw_features": {
+        "file_format": {
+          "is_scanned": false,
+          "text_sample_len": 1383
+        },
+        "layout": {
+          "column_count": 1,
+          "has_sidebar": false,
+          "has_bbox_multi_column": false
+        },
+        "visuals": {
+          "has_table": false,
+          "max_table_columns": 0,
+          "has_implicit_table": false,
+          "image_count": 0,
+          "significant_image_count": 0,
+          "image_details": []
+        }
+      },
+      "layout_visual_features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_bbox_multi_column": false,
+        "has_table": false,
+        "max_table_columns": 0,
+        "has_implicit_table": false,
+        "image_count": 0,
+        "significant_image_count": 0,
+        "image_details": []
+      }
+    },
+    {
+      "filename": "Shahbaz Muhammad Alvi_MultiPage Classic Layout non-ats.pdf",
+      "path": "108 CVs\\Non-ATS\\Shahbaz Muhammad Alvi_MultiPage Classic Layout non-ats.pdf",
+      "true_label": "Non-ATS",
+      "predicted": "ATS",
+      "structural_confidence": 0.964,
+      "threshold": 0.6,
+      "threshold_margin": 0.364,
+      "margin_label": "comfortable",
+      "soft_gate_scores": {
+        "contact_info": 1.0,
+        "fonts": 0.82,
+        "margins": 1.0,
+        "headings": 1.0,
+        "bullets": 1.0,
+        "anti_spam": 1.0
+      },
+      "soft_gates_narrow": {},
+      "soft_gates_comfortable": {
+        "contact_info": 1.0,
+        "margins": 1.0,
+        "headings": 1.0,
+        "bullets": 1.0,
+        "anti_spam": 1.0
+      },
+      "hard_gates": [
+        {
+          "gate_id": "file_format",
+          "passed": true,
+          "details": "Text-based PDF with selectable text."
+        },
+        {
+          "gate_id": "layout",
+          "passed": true,
+          "details": "Single-column layout with no sidebar zones."
+        },
+        {
+          "gate_id": "visuals",
+          "passed": true,
+          "details": "No tables, charts, graphics, icons, or photos detected."
+        }
+      ],
+      "failed_hard_gate_ids": [],
+      "hard_gate_raw_features": {
+        "file_format": {
+          "is_scanned": false,
+          "text_sample_len": 2654
+        },
+        "layout": {
+          "column_count": 1,
+          "has_sidebar": false,
+          "has_bbox_multi_column": false
+        },
+        "visuals": {
+          "has_table": true,
+          "max_table_columns": 2,
+          "has_implicit_table": false,
+          "image_count": 0,
+          "significant_image_count": 0,
+          "image_details": []
+        }
+      },
+      "layout_visual_features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_bbox_multi_column": false,
+        "has_table": true,
+        "max_table_columns": 2,
+        "has_implicit_table": false,
+        "image_count": 0,
+        "significant_image_count": 0,
+        "image_details": []
+      }
+    },
+    {
+      "filename": "Zain ul Abdin_Tabular Layout non-ats.pdf",
+      "path": "108 CVs\\Non-ATS\\Zain ul Abdin_Tabular Layout non-ats.pdf",
+      "true_label": "Non-ATS",
+      "predicted": "ATS",
+      "structural_confidence": 0.683,
+      "threshold": 0.6,
+      "threshold_margin": 0.083,
+      "margin_label": "narrow",
+      "soft_gate_scores": {
+        "contact_info": 1.0,
+        "fonts": 0.0,
+        "margins": 1.0,
+        "headings": 0.667,
+        "bullets": 0.5,
+        "anti_spam": 1.0
+      },
+      "soft_gates_narrow": {
+        "fonts": 0.0,
+        "headings": 0.667,
+        "bullets": 0.5
+      },
+      "soft_gates_comfortable": {
+        "contact_info": 1.0,
+        "margins": 1.0,
+        "anti_spam": 1.0
+      },
+      "hard_gates": [
+        {
+          "gate_id": "file_format",
+          "passed": true,
+          "details": "Text-based PDF with selectable text."
+        },
+        {
+          "gate_id": "layout",
+          "passed": true,
+          "details": "Single-column layout with no sidebar zones."
+        },
+        {
+          "gate_id": "visuals",
+          "passed": true,
+          "details": "No tables, charts, graphics, icons, or photos detected."
+        }
+      ],
+      "failed_hard_gate_ids": [],
+      "hard_gate_raw_features": {
+        "file_format": {
+          "is_scanned": false,
+          "text_sample_len": 4000
+        },
+        "layout": {
+          "column_count": 1,
+          "has_sidebar": false,
+          "has_bbox_multi_column": false
+        },
+        "visuals": {
+          "has_table": false,
+          "max_table_columns": 0,
+          "has_implicit_table": true,
+          "image_count": 0,
+          "significant_image_count": 0,
+          "image_details": []
+        }
+      },
+      "layout_visual_features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_bbox_multi_column": false,
+        "has_table": false,
+        "max_table_columns": 0,
+        "has_implicit_table": true,
+        "image_count": 0,
+        "significant_image_count": 0,
+        "image_details": []
+      }
+    }
+  ],
+  "by_soft_gate": [
+    {
+      "gate_id": "anti_spam",
+      "fp_cleared_comfortably": 5,
+      "fp_fraction_comfortable": 1.0,
+      "mean_soft_score": 1.0,
+      "min_soft_score": 1.0,
+      "max_soft_score": 1.0
+    },
+    {
+      "gate_id": "bullets",
+      "fp_cleared_comfortably": 3,
+      "fp_fraction_comfortable": 0.6,
+      "mean_soft_score": 0.67,
+      "min_soft_score": 0.0,
+      "max_soft_score": 1.0
+    },
+    {
+      "gate_id": "contact_info",
+      "fp_cleared_comfortably": 5,
+      "fp_fraction_comfortable": 1.0,
+      "mean_soft_score": 1.0,
+      "min_soft_score": 1.0,
+      "max_soft_score": 1.0
+    },
+    {
+      "gate_id": "fonts",
+      "fp_cleared_comfortably": 1,
+      "fp_fraction_comfortable": 0.2,
+      "mean_soft_score": 0.364,
+      "min_soft_score": 0.0,
+      "max_soft_score": 1.0
+    },
+    {
+      "gate_id": "headings",
+      "fp_cleared_comfortably": 3,
+      "fp_fraction_comfortable": 0.6,
+      "mean_soft_score": 0.867,
+      "min_soft_score": 0.667,
+      "max_soft_score": 1.0
+    },
+    {
+      "gate_id": "margins",
+      "fp_cleared_comfortably": 3,
+      "fp_fraction_comfortable": 0.6,
+      "mean_soft_score": 0.8,
+      "min_soft_score": 0.3,
+      "max_soft_score": 1.0
+    }
+  ]
+}

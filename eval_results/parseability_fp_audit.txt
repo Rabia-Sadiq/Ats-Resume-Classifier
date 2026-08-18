@@ -1,0 +1,29 @@
+Parseability False-Positive Audit (108-CV benchmark)
+=======================================================
+True-Non-ATS resumes: 59
+False positives (predicted ATS): 5
+Precision: 91.5% on Non-ATS alone
+Threshold: 0.6
+
+FP confidence margins (sorted by margin above threshold):
+  NonATS_06_Occupational_Therapist.pdf: conf=0.628 (+0.028, barely_above)
+  Zain ul Abdin_Tabular Layout non-ats.pdf: conf=0.683 (+0.083, narrow)
+  Dr Hammad Ejaz Khan_Tabular Layout non-ats.pdf: conf=0.700 (+0.100, narrow)
+  Ali Irtiza_MultiPage Classic Layout not-ats.pdf: conf=0.940 (+0.340, comfortable)
+  Shahbaz Muhammad Alvi_MultiPage Classic Layout non-ats.pdf: conf=0.964 (+0.364, comfortable)
+
+Soft gates cleared comfortably in FPs (score >= 0.85):
+  anti_spam: 5/5 FPs (mean=1.000, min=1.000)
+  contact_info: 5/5 FPs (mean=1.000, min=1.000)
+  bullets: 3/5 FPs (mean=0.670, min=0.000)
+  headings: 3/5 FPs (mean=0.867, min=0.667)
+  margins: 3/5 FPs (mean=0.800, min=0.300)
+  fonts: 1/5 FPs (mean=0.364, min=0.000)
+
+Hard gates — all FPs should pass; verify none are mis-detected:
+
+Narrow soft-gate patterns (score < 0.7):
+  none_narrow: 2
+  bullets+fonts: 1
+  fonts+headings+margins: 1
+  bullets+fonts+headings: 1

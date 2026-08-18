@@ -1,0 +1,755 @@
+{
+  "false_negatives": [
+    {
+      "name": "15_Pharmacist_ATS_Contemporary.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 88,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 100,
+        "contact_info": 100,
+        "fonts": 100,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 0,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "headings"
+      ]
+    },
+    {
+      "name": "Chaudry Umair Tariq_ATS.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 75,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 0,
+        "contact_info": 0,
+        "fonts": 100,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 100,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "visuals",
+        "contact_info"
+      ]
+    },
+    {
+      "name": "Sana Abbasi_Left Sidebar Layout.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 75,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 0,
+        "contact_info": 0,
+        "fonts": 100,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 100,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "visuals",
+        "contact_info"
+      ]
+    },
+    {
+      "name": "Saqib Ali Khan_MultiPage Picture Layout.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 75,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 0,
+        "contact_info": 100,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 100,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "visuals",
+        "fonts"
+      ]
+    },
+    {
+      "name": "Syed Aneeq Shah_Tabular Layout.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 75,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 0,
+        "contact_info": 100,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 100,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "visuals",
+        "fonts"
+      ]
+    },
+    {
+      "name": "11_Supply_Chain_Manager_ATS_Classic.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 100,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 0,
+        "headings": 100,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "contact_info",
+        "fonts",
+        "acronyms"
+      ]
+    },
+    {
+      "name": "13_Business_Analyst_ATS_Shaded.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 100,
+        "contact_info": 0,
+        "fonts": 100,
+        "file_format": 100,
+        "acronyms": 0,
+        "headings": 100,
+        "anti_spam": 0
+      },
+      "failed_rules": [
+        "contact_info",
+        "acronyms",
+        "anti_spam"
+      ]
+    },
+    {
+      "name": "ATS_01_Accountant.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 100,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 0,
+        "headings": 100,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "contact_info",
+        "fonts",
+        "acronyms"
+      ]
+    },
+    {
+      "name": "ATS_02_Web_Developer.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 100,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 0,
+        "headings": 100,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "contact_info",
+        "fonts",
+        "acronyms"
+      ]
+    },
+    {
+      "name": "ATS_03_Electrical_Engineer.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 100,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 100,
+        "anti_spam": 0
+      },
+      "failed_rules": [
+        "contact_info",
+        "fonts",
+        "anti_spam"
+      ]
+    },
+    {
+      "name": "ATS_05_Veterinarian.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 100,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 0,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "contact_info",
+        "fonts",
+        "headings"
+      ]
+    },
+    {
+      "name": "ATS_08_Journalist.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 100,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 100,
+        "anti_spam": 0
+      },
+      "failed_rules": [
+        "contact_info",
+        "fonts",
+        "anti_spam"
+      ]
+    },
+    {
+      "name": "ATS_10_Research_Scientist.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 100,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 0,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "contact_info",
+        "fonts",
+        "headings"
+      ]
+    },
+    {
+      "name": "ATS_11_Interior_Designer.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 100,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 0,
+        "headings": 100,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "contact_info",
+        "fonts",
+        "acronyms"
+      ]
+    },
+    {
+      "name": "ATS_12_Executive_Chef.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 100,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 0,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "contact_info",
+        "fonts",
+        "headings"
+      ]
+    },
+    {
+      "name": "ATS_13_Physical_Therapist.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 100,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 100,
+        "anti_spam": 0
+      },
+      "failed_rules": [
+        "contact_info",
+        "fonts",
+        "anti_spam"
+      ]
+    },
+    {
+      "name": "ATS_17_Technical_Writer.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 100,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 0,
+        "headings": 100,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "contact_info",
+        "fonts",
+        "acronyms"
+      ]
+    },
+    {
+      "name": "ATS_18_Management_Consultant.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 100,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 100,
+        "anti_spam": 0
+      },
+      "failed_rules": [
+        "contact_info",
+        "fonts",
+        "anti_spam"
+      ]
+    },
+    {
+      "name": "ATS_19_Logistics_Coordinator.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 100,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 0,
+        "headings": 100,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "contact_info",
+        "fonts",
+        "acronyms"
+      ]
+    },
+    {
+      "name": "ATS_20_Dental_Hygienist.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 100,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 0,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "contact_info",
+        "fonts",
+        "headings"
+      ]
+    },
+    {
+      "name": "Qazi Junaid Ahmad_Tabular Layout ats.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 0,
+        "contact_info": 100,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 100,
+        "anti_spam": 0
+      },
+      "failed_rules": [
+        "visuals",
+        "fonts",
+        "anti_spam"
+      ]
+    },
+    {
+      "name": "Saamiya Siddiqui_MultiPage Classic Layout ats.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 0,
+        "contact_info": 100,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 0,
+        "headings": 100,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "visuals",
+        "fonts",
+        "acronyms"
+      ]
+    },
+    {
+      "name": "Samra Ashraf_Tabular Picture Layout ats.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 0,
+        "contact_info": 100,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 0,
+        "headings": 100,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "visuals",
+        "fonts",
+        "acronyms"
+      ]
+    },
+    {
+      "name": "Tanseer Haider_Left Sidebar Picture Layout ats.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 100,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 100,
+        "anti_spam": 0
+      },
+      "failed_rules": [
+        "contact_info",
+        "fonts",
+        "anti_spam"
+      ]
+    },
+    {
+      "name": "Umar Hayat_Minimalist Single Column Layout ats.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 62,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 0,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 100,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "visuals",
+        "contact_info",
+        "fonts"
+      ]
+    },
+    {
+      "name": "Amjad Ali_MultiPage Classic Layout.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 50,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 0,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 0,
+        "headings": 100,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "visuals",
+        "contact_info",
+        "fonts",
+        "acronyms"
+      ]
+    },
+    {
+      "name": "ATS_15_Environmental_Scientist.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 50,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 0,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 0,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "visuals",
+        "contact_info",
+        "fonts",
+        "headings"
+      ]
+    },
+    {
+      "name": "Core Competencies_MultiPage Classic Layout.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 50,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 0,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 0,
+        "headings": 100,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "visuals",
+        "contact_info",
+        "fonts",
+        "acronyms"
+      ]
+    },
+    {
+      "name": "Dr Farukh Ahmad_Tabular Layout.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 50,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 0,
+        "contact_info": 100,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 0,
+        "headings": 0,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "visuals",
+        "fonts",
+        "acronyms",
+        "headings"
+      ]
+    },
+    {
+      "name": "Rai Muhammad Salman_Tabular Picture Layout ats.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 50,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 0,
+        "contact_info": 100,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 0,
+        "anti_spam": 0
+      },
+      "failed_rules": [
+        "visuals",
+        "fonts",
+        "headings",
+        "anti_spam"
+      ]
+    },
+    {
+      "name": "Sanjay Kumar_Tabular Picture Layout.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 50,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 0,
+        "contact_info": 100,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 0,
+        "headings": 100,
+        "anti_spam": 0
+      },
+      "failed_rules": [
+        "visuals",
+        "fonts",
+        "acronyms",
+        "anti_spam"
+      ]
+    },
+    {
+      "name": "Zeeshan Ali_Left Sidebar Picture Layout ats.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 50,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 0,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 0,
+        "headings": 100,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "visuals",
+        "contact_info",
+        "fonts",
+        "acronyms"
+      ]
+    },
+    {
+      "name": "Business Development_Tabular Layout.pdf",
+      "true_label": "ATS",
+      "pred_label": "Non-ATS",
+      "ats_score": 38,
+      "pass_status": false,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 0,
+        "contact_info": 0,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 0,
+        "anti_spam": 0
+      },
+      "failed_rules": [
+        "visuals",
+        "contact_info",
+        "fonts",
+        "headings",
+        "anti_spam"
+      ]
+    }
+  ],
+  "false_positives": [
+    {
+      "name": "Ali Irtiza_MultiPage Classic Layout not-ats.pdf",
+      "true_label": "Non-ATS",
+      "pred_label": "ATS",
+      "ats_score": 88,
+      "pass_status": true,
+      "category_scores": {
+        "layout": 100,
+        "visuals": 100,
+        "contact_info": 100,
+        "fonts": 0,
+        "file_format": 100,
+        "acronyms": 100,
+        "headings": 100,
+        "anti_spam": 100
+      },
+      "failed_rules": [
+        "fonts"
+      ]
+    }
+  ]
+}

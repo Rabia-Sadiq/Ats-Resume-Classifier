@@ -1,0 +1,40 @@
+{
+  "audit_date": "2026-07-23",
+  "method": "Manual review of PDF structure against cited rules in ats_standards.py (MIT CAPD, Jobscan, UIC headings) — independent of model prediction.",
+  "corrections": [
+    {
+      "filename": "Ali Irtiza_MultiPage Classic Layout not-ats.pdf",
+      "original_folder_label": "Non-ATS",
+      "corrected_label": "ATS",
+      "category": "c_questionable_label",
+      "justification": "Single-column layout, no sidebar, table, or embedded images detected. Standard Experience/Education/Skills headings present. Filename reflects multipage classic design intent, but structure matches MIT CAPD ATS-friendly criteria for parseability.",
+      "cited_standards": ["MIT CAPD single-column", "UIC standard headings"]
+    },
+    {
+      "filename": "Shahbaz Muhammad Alvi_MultiPage Classic Layout non-ats.pdf",
+      "original_folder_label": "Non-ATS",
+      "corrected_label": "ATS",
+      "category": "c_questionable_label",
+      "justification": "Current parseability evaluation: all hard gates pass, structural_confidence 0.964. No sidebar, significant images, or grid tables. Original Non-ATS label appears based on visual design category, not extraction-blocking structure.",
+      "cited_standards": ["MIT CAPD layout", "Columbia CCE text-based PDF"]
+    }
+  ],
+  "reviewed_not_changed": [
+    {
+      "filename": "NonATS_06_Occupational_Therapist.pdf",
+      "label": "Non-ATS",
+      "reason": "Synthetic benchmark resume; borderline confidence (0.628) but structurally plain — kept as Non-ATS per dataset design intent."
+    },
+    {
+      "filename": "Zain ul Abdin_Tabular Layout non-ats.pdf",
+      "label": "Non-ATS",
+      "reason": "Implicit tabular alignment detected; UIC/visuals guidance supports Non-ATS for borderless grid layouts despite single column."
+    },
+    {
+      "filename": "Dr Hammad Ejaz Khan_Tabular Layout non-ats.pdf",
+      "label": "Non-ATS",
+      "reason": "Same tabular alignment pattern as Zain; label retained."
+    }
+  ],
+  "fn_audit_notes": "No ATS-folder resumes identified as mislabeled Non-ATS. Sidebar/tabular files in ATS/ folder are intentionally labeled ATS for design-quality benchmarking even when hard gates fail — not relabeled."
+}

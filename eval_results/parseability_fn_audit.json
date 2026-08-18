@@ -1,0 +1,1566 @@
+{
+  "summary": {
+    "ats_total": 48,
+    "false_negative_count": 13,
+    "recall_true_ats": 0.7292,
+    "false_positive_count": 0
+  },
+  "false_negatives": [
+    {
+      "filename": "Amjad Ali_MultiPage Classic Layout.pdf",
+      "path": "108 CVs\\ATS\\Amjad Ali_MultiPage Classic Layout.pdf",
+      "true_label": "ATS",
+      "predicted": "Non-ATS",
+      "structural_confidence": 0.555,
+      "failed_gate_ids": [
+        "visuals",
+        "contact_info",
+        "fonts"
+      ],
+      "failed_hard_gate_ids": [
+        "visuals"
+      ],
+      "gates": [
+        {
+          "gate_id": "visuals",
+          "details": "Visual parsing risk: tables/grids.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": true,
+            "image_count": 0,
+            "image_details": []
+          }
+        },
+        {
+          "gate_id": "contact_info",
+          "details": "Missing email, phone in extractable text.",
+          "raw_features": {
+            "email_in_text_sample": false,
+            "phone_in_text_sample": false,
+            "email_spans": [],
+            "phone_spans": [],
+            "body_zone_contact": false
+          }
+        },
+        {
+          "gate_id": "fonts",
+          "details": "Non web-safe body fonts ['alegreya']; web-safe+size ratio 0%.",
+          "raw_features": {
+            "total_spans": 124,
+            "body_zone_spans": 97,
+            "sub_10pt_sizes": [],
+            "web_safe_ratio": 0.0,
+            "unsafe_families": [
+              "alegreya"
+            ],
+            "artifact_unsafe_families": [],
+            "legitimate_unsafe_families": [
+              "alegreya"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "filename": "Business Development_Tabular Layout.pdf",
+      "path": "108 CVs\\ATS\\Business Development_Tabular Layout.pdf",
+      "true_label": "ATS",
+      "predicted": "Non-ATS",
+      "structural_confidence": 0.366,
+      "failed_gate_ids": [
+        "visuals",
+        "contact_info",
+        "fonts",
+        "bullets"
+      ],
+      "failed_hard_gate_ids": [
+        "visuals"
+      ],
+      "gates": [
+        {
+          "gate_id": "visuals",
+          "details": "Visual parsing risk: tables/grids.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": true,
+            "image_count": 1,
+            "image_details": [
+              {
+                "area_pct": 0.63,
+                "position": "corner",
+                "overlaps_text": false
+              }
+            ]
+          }
+        },
+        {
+          "gate_id": "contact_info",
+          "details": "Missing phone in extractable text.",
+          "raw_features": {
+            "email_in_text_sample": true,
+            "phone_in_text_sample": false,
+            "email_spans": [
+              {
+                "text": "taimoor13@icloud.com",
+                "y_ratio": 0.158,
+                "zone": "body"
+              }
+            ],
+            "phone_spans": [],
+            "body_zone_contact": true
+          }
+        },
+        {
+          "gate_id": "fonts",
+          "details": "Body-zone web-safe+size ratio 0%.",
+          "raw_features": {
+            "total_spans": 89,
+            "body_zone_spans": 0,
+            "sub_10pt_sizes": [],
+            "web_safe_ratio": 0.18,
+            "unsafe_families": [
+              "fira sans",
+              "fira sans,"
+            ],
+            "artifact_unsafe_families": [],
+            "legitimate_unsafe_families": [
+              "fira sans",
+              "fira sans,"
+            ]
+          }
+        },
+        {
+          "gate_id": "bullets",
+          "details": "Non-standard bullet glyphs detected (score=0.00). Examples: [\"'\u25cf'\"].",
+          "raw_features": {
+            "has_non_standard_bullets": true,
+            "examples": [
+              "'\u25cf'"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "filename": "Core Competencies_MultiPage Classic Layout.pdf",
+      "path": "108 CVs\\ATS\\Core Competencies_MultiPage Classic Layout.pdf",
+      "true_label": "ATS",
+      "predicted": "Non-ATS",
+      "structural_confidence": 0.955,
+      "failed_gate_ids": [
+        "visuals"
+      ],
+      "failed_hard_gate_ids": [
+        "visuals"
+      ],
+      "gates": [
+        {
+          "gate_id": "visuals",
+          "details": "Visual parsing risk: tables/grids.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": true,
+            "image_count": 0,
+            "image_details": []
+          }
+        }
+      ]
+    },
+    {
+      "filename": "Dr Farukh Ahmad_Tabular Layout.pdf",
+      "path": "108 CVs\\ATS\\Dr Farukh Ahmad_Tabular Layout.pdf",
+      "true_label": "ATS",
+      "predicted": "Non-ATS",
+      "structural_confidence": 0.873,
+      "failed_gate_ids": [
+        "visuals"
+      ],
+      "failed_hard_gate_ids": [
+        "visuals"
+      ],
+      "gates": [
+        {
+          "gate_id": "visuals",
+          "details": "Visual parsing risk: tables/grids.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": true,
+            "image_count": 1,
+            "image_details": [
+              {
+                "area_pct": 2.03,
+                "position": "center",
+                "overlaps_text": false
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "filename": "Qazi Junaid Ahmad_Tabular Layout ats.pdf",
+      "path": "108 CVs\\ATS\\Qazi Junaid Ahmad_Tabular Layout ats.pdf",
+      "true_label": "ATS",
+      "predicted": "Non-ATS",
+      "structural_confidence": 0.654,
+      "failed_gate_ids": [
+        "visuals",
+        "fonts",
+        "anti_spam"
+      ],
+      "failed_hard_gate_ids": [
+        "visuals"
+      ],
+      "gates": [
+        {
+          "gate_id": "visuals",
+          "details": "Visual parsing risk: tables/grids, 5 embedded image(s)/graphics.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": true,
+            "image_count": 5,
+            "image_details": [
+              {
+                "area_pct": 96.16,
+                "position": "center",
+                "overlaps_text": true
+              },
+              {
+                "area_pct": 1.49,
+                "position": "other",
+                "overlaps_text": true
+              },
+              {
+                "area_pct": 1.13,
+                "position": "other",
+                "overlaps_text": true
+              }
+            ]
+          }
+        },
+        {
+          "gate_id": "fonts",
+          "details": "Sub-10pt body-zone text ([7.6, 8.5, 9.0, 9.5]pt); web-safe+size ratio 24%.",
+          "raw_features": {
+            "total_spans": 185,
+            "body_zone_spans": 139,
+            "sub_10pt_sizes": [
+              7.6,
+              8.5,
+              9.0,
+              9.5,
+              10.0
+            ],
+            "web_safe_ratio": 1.0,
+            "unsafe_families": [],
+            "artifact_unsafe_families": [],
+            "legitimate_unsafe_families": []
+          }
+        },
+        {
+          "gate_id": "anti_spam",
+          "details": "Near-white/hidden text spans in body (9, score=0.00).",
+          "raw_features": {
+            "near_white_span_count": 185,
+            "samples": [
+              {
+                "text": "1 / 3",
+                "color": 9083816,
+                "y_ratio": 0.953
+              },
+              {
+                "text": "QAZI JUNAID AHMAD",
+                "color": 1780298,
+                "y_ratio": 0.091
+              },
+              {
+                "text": "Program Coordinator | Digital Governance",
+                "color": 3046779,
+                "y_ratio": 0.123
+              },
+              {
+                "text": "Phone:",
+                "color": 1780298,
+                "y_ratio": 0.171
+              },
+              {
+                "text": "+92 312 0855 105",
+                "color": 4018015,
+                "y_ratio": 0.171
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "filename": "Rai Muhammad Salman_Tabular Picture Layout ats.pdf",
+      "path": "108 CVs\\ATS\\Rai Muhammad Salman_Tabular Picture Layout ats.pdf",
+      "true_label": "ATS",
+      "predicted": "Non-ATS",
+      "structural_confidence": 0.723,
+      "failed_gate_ids": [
+        "visuals",
+        "anti_spam"
+      ],
+      "failed_hard_gate_ids": [
+        "visuals"
+      ],
+      "gates": [
+        {
+          "gate_id": "visuals",
+          "details": "Visual parsing risk: tables/grids.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": true,
+            "image_count": 1,
+            "image_details": [
+              {
+                "area_pct": 1.48,
+                "position": "corner",
+                "overlaps_text": false
+              }
+            ]
+          }
+        },
+        {
+          "gate_id": "anti_spam",
+          "details": "Near-white/hidden text spans in body (17, score=0.00).",
+          "raw_features": {
+            "near_white_span_count": 76,
+            "samples": [
+              {
+                "text": "Rai Muhammad Salman Habib Kharal, AHC",
+                "color": 16777215,
+                "y_ratio": 0.035
+              },
+              {
+                "text": "rmsalman13@gmail.com",
+                "color": 16777215,
+                "y_ratio": 0.1
+              },
+              {
+                "text": "(+92) 300-5858118",
+                "color": 16777215,
+                "y_ratio": 0.101
+              },
+              {
+                "text": "Islamabad / Rawalpindi",
+                "color": 16777215,
+                "y_ratio": 0.1
+              },
+              {
+                "text": "Corporate Commercial Law",
+                "color": 16777215,
+                "y_ratio": 0.438
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "filename": "Saamiya Siddiqui_MultiPage Classic Layout ats.pdf",
+      "path": "108 CVs\\ATS\\Saamiya Siddiqui_MultiPage Classic Layout ats.pdf",
+      "true_label": "ATS",
+      "predicted": "Non-ATS",
+      "structural_confidence": 0.85,
+      "failed_gate_ids": [
+        "visuals",
+        "margins"
+      ],
+      "failed_hard_gate_ids": [
+        "visuals"
+      ],
+      "gates": [
+        {
+          "gate_id": "visuals",
+          "details": "Visual parsing risk: tables/grids.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": false,
+            "image_count": 0,
+            "image_details": []
+          }
+        },
+        {
+          "gate_id": "margins",
+          "details": "Content margin below 0.5\" minimum (tightest side \u2248 0.19\", score=0.00).",
+          "raw_features": {
+            "sides": {
+              "left": 0.19,
+              "right": 0.592305555555555,
+              "top": 0.5243333333333327,
+              "bottom": 1.224333333333334
+            },
+            "min_side_inches": 0.19,
+            "below_minimum": true
+          }
+        }
+      ]
+    },
+    {
+      "filename": "Samra Ashraf_Tabular Picture Layout ats.pdf",
+      "path": "108 CVs\\ATS\\Samra Ashraf_Tabular Picture Layout ats.pdf",
+      "true_label": "ATS",
+      "predicted": "Non-ATS",
+      "structural_confidence": 0.701,
+      "failed_gate_ids": [
+        "visuals",
+        "fonts",
+        "margins"
+      ],
+      "failed_hard_gate_ids": [
+        "visuals"
+      ],
+      "gates": [
+        {
+          "gate_id": "visuals",
+          "details": "Visual parsing risk: tables/grids.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": true,
+            "image_count": 1,
+            "image_details": [
+              {
+                "area_pct": 1.22,
+                "position": "corner",
+                "overlaps_text": false
+              }
+            ]
+          }
+        },
+        {
+          "gate_id": "fonts",
+          "details": "Non web-safe body fonts ['ubuntu']; web-safe+size ratio 3%.",
+          "raw_features": {
+            "total_spans": 86,
+            "body_zone_spans": 66,
+            "sub_10pt_sizes": [],
+            "web_safe_ratio": 0.023,
+            "unsafe_families": [
+              "ubuntu"
+            ],
+            "artifact_unsafe_families": [],
+            "legitimate_unsafe_families": [
+              "ubuntu"
+            ]
+          }
+        },
+        {
+          "gate_id": "margins",
+          "details": "Content margin below 0.5\" minimum (tightest side \u2248 0.33\", score=0.30).",
+          "raw_features": {
+            "sides": {
+              "left": 0.3340277777777778,
+              "right": 1.1616592386666662,
+              "top": 0.989282597222222,
+              "bottom": 1.4554951805555558
+            },
+            "min_side_inches": 0.334,
+            "below_minimum": true
+          }
+        }
+      ]
+    },
+    {
+      "filename": "Sana Abbasi_Left Sidebar Layout.pdf",
+      "path": "108 CVs\\ATS\\Sana Abbasi_Left Sidebar Layout.pdf",
+      "true_label": "ATS",
+      "predicted": "Non-ATS",
+      "structural_confidence": 0.747,
+      "failed_gate_ids": [
+        "visuals",
+        "contact_info",
+        "margins"
+      ],
+      "failed_hard_gate_ids": [
+        "visuals"
+      ],
+      "gates": [
+        {
+          "gate_id": "visuals",
+          "details": "Visual parsing risk: tables/grids.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": false,
+            "image_count": 0,
+            "image_details": []
+          }
+        },
+        {
+          "gate_id": "contact_info",
+          "details": "Contact present in header/footer only (email=header, phone=header).",
+          "raw_features": {
+            "email_in_text_sample": true,
+            "phone_in_text_sample": true,
+            "email_spans": [
+              {
+                "text": "MA0025972@GMAIL.COM",
+                "y_ratio": 0.058,
+                "zone": "header"
+              }
+            ],
+            "phone_spans": [
+              {
+                "text": "0340-0483492",
+                "y_ratio": 0.038,
+                "zone": "header"
+              }
+            ],
+            "body_zone_contact": false
+          }
+        },
+        {
+          "gate_id": "margins",
+          "details": "Content margin below 0.5\" minimum (tightest side \u2248 0.49\", score=0.30).",
+          "raw_features": {
+            "sides": {
+              "left": 0.48666666666666664,
+              "right": 0.5466909722222226,
+              "top": 1.511772222222223,
+              "bottom": 1.7875333333333334
+            },
+            "min_side_inches": 0.487,
+            "below_minimum": true
+          }
+        }
+      ]
+    },
+    {
+      "filename": "Sanjay Kumar_Tabular Picture Layout.pdf",
+      "path": "108 CVs\\ATS\\Sanjay Kumar_Tabular Picture Layout.pdf",
+      "true_label": "ATS",
+      "predicted": "Non-ATS",
+      "structural_confidence": 0.665,
+      "failed_gate_ids": [
+        "visuals",
+        "fonts",
+        "anti_spam"
+      ],
+      "failed_hard_gate_ids": [
+        "visuals"
+      ],
+      "gates": [
+        {
+          "gate_id": "visuals",
+          "details": "Visual parsing risk: tables/grids.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": false,
+            "image_count": 0,
+            "image_details": []
+          }
+        },
+        {
+          "gate_id": "fonts",
+          "details": "Sub-10pt body-zone text ([8.1, 9.4]pt); web-safe+size ratio 0%.",
+          "raw_features": {
+            "total_spans": 89,
+            "body_zone_spans": 78,
+            "sub_10pt_sizes": [
+              8.1,
+              9.4
+            ],
+            "web_safe_ratio": 0.0,
+            "unsafe_families": [
+              "type3 (5 0 r)",
+              "type3 (6 0 r)",
+              "type3 (7 0 r)",
+              "type3 (76 0 r)",
+              "type3 (77 0 r)",
+              "type3 (78 0 r)",
+              "type3 (79 0 r)",
+              "type3 (80 0 r)",
+              "type3 (81 0 r)",
+              "type3 (82 0 r)"
+            ],
+            "artifact_unsafe_families": [],
+            "legitimate_unsafe_families": [
+              "type3 (5 0 r)",
+              "type3 (6 0 r)",
+              "type3 (7 0 r)",
+              "type3 (76 0 r)",
+              "type3 (77 0 r)",
+              "type3 (78 0 r)",
+              "type3 (79 0 r)",
+              "type3 (80 0 r)",
+              "type3 (81 0 r)",
+              "type3 (82 0 r)"
+            ]
+          }
+        },
+        {
+          "gate_id": "anti_spam",
+          "details": "Near-white/hidden text spans in body (4, score=0.40).",
+          "raw_features": {
+            "near_white_span_count": 89,
+            "samples": [
+              {
+                "text": "Sanjay Kumar",
+                "color": 16777215,
+                "y_ratio": 0.112
+              },
+              {
+                "text": "Experienced Banker with 14+ years of pro",
+                "color": 1976633,
+                "y_ratio": 0.243
+              },
+              {
+                "text": "customer relationship management, branch",
+                "color": 1976633,
+                "y_ratio": 0.263
+              },
+              {
+                "text": "achieve deposit mobilization targets, en",
+                "color": 1976633,
+                "y_ratio": 0.282
+              },
+              {
+                "text": "business development, risk assessment, a",
+                "color": 1976633,
+                "y_ratio": 0.301
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "filename": "Tanseer Haider_Left Sidebar Picture Layout ats.pdf",
+      "path": "108 CVs\\ATS\\Tanseer Haider_Left Sidebar Picture Layout ats.pdf",
+      "true_label": "ATS",
+      "predicted": "Non-ATS",
+      "structural_confidence": 0.345,
+      "failed_gate_ids": [
+        "contact_info",
+        "fonts",
+        "margins",
+        "anti_spam"
+      ],
+      "failed_hard_gate_ids": [],
+      "gates": [
+        {
+          "gate_id": "contact_info",
+          "details": "Missing phone in extractable text.",
+          "raw_features": {
+            "email_in_text_sample": true,
+            "phone_in_text_sample": false,
+            "email_spans": [
+              {
+                "text": "tanseer74@gmail.com",
+                "y_ratio": 0.051,
+                "zone": "header"
+              }
+            ],
+            "phone_spans": [],
+            "body_zone_contact": false
+          }
+        },
+        {
+          "gate_id": "fonts",
+          "details": "Sub-10pt body-zone text ([9.0, 9.1]pt); web-safe+size ratio 0%.",
+          "raw_features": {
+            "total_spans": 63,
+            "body_zone_spans": 57,
+            "sub_10pt_sizes": [
+              9.0,
+              9.1,
+              10.0
+            ],
+            "web_safe_ratio": 0.0,
+            "unsafe_families": [
+              "poppins",
+              "poppins-semi"
+            ],
+            "artifact_unsafe_families": [],
+            "legitimate_unsafe_families": [
+              "poppins",
+              "poppins-semi"
+            ]
+          }
+        },
+        {
+          "gate_id": "margins",
+          "details": "Content margin below 0.5\" minimum (tightest side \u2248 0.36\", score=0.30).",
+          "raw_features": {
+            "sides": {
+              "left": 0.3621504582437303,
+              "right": 1.3947626456696283,
+              "top": 1.4322250288482712,
+              "bottom": 1.4922532075450003
+            },
+            "min_side_inches": 0.362,
+            "below_minimum": true
+          }
+        },
+        {
+          "gate_id": "anti_spam",
+          "details": "Near-white/hidden text spans in body (7, score=0.00).",
+          "raw_features": {
+            "near_white_span_count": 41,
+            "samples": [
+              {
+                "text": "TANSEER HAIDER",
+                "color": 16777215,
+                "y_ratio": 0.054
+              },
+              {
+                "text": "+923425154454",
+                "color": 2565670,
+                "y_ratio": 0.026
+              },
+              {
+                "text": "tanseer74@gmail.com",
+                "color": 2565670,
+                "y_ratio": 0.051
+              },
+              {
+                "text": "Islamabad, Pakistan",
+                "color": 2565670,
+                "y_ratio": 0.076
+              },
+              {
+                "text": "Professional Experience",
+                "color": 16777215,
+                "y_ratio": 0.375
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "filename": "Umar Hayat_Minimalist Single Column Layout ats.pdf",
+      "path": "108 CVs\\ATS\\Umar Hayat_Minimalist Single Column Layout ats.pdf",
+      "true_label": "ATS",
+      "predicted": "Non-ATS",
+      "structural_confidence": 0.495,
+      "failed_gate_ids": [
+        "visuals",
+        "contact_info",
+        "fonts",
+        "margins"
+      ],
+      "failed_hard_gate_ids": [
+        "visuals"
+      ],
+      "gates": [
+        {
+          "gate_id": "visuals",
+          "details": "Visual parsing risk: tables/grids.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": true,
+            "image_count": 0,
+            "image_details": []
+          }
+        },
+        {
+          "gate_id": "contact_info",
+          "details": "Missing email in extractable text.",
+          "raw_features": {
+            "email_in_text_sample": false,
+            "phone_in_text_sample": true,
+            "email_spans": [],
+            "phone_spans": [
+              {
+                "text": "0300-7027970",
+                "y_ratio": 0.12,
+                "zone": "body"
+              }
+            ],
+            "body_zone_contact": true
+          }
+        },
+        {
+          "gate_id": "fonts",
+          "details": "Non web-safe body fonts ['opensans']; web-safe+size ratio 0%.",
+          "raw_features": {
+            "total_spans": 280,
+            "body_zone_spans": 216,
+            "sub_10pt_sizes": [
+              10.0
+            ],
+            "web_safe_ratio": 0.0,
+            "unsafe_families": [
+              "opensans"
+            ],
+            "artifact_unsafe_families": [],
+            "legitimate_unsafe_families": [
+              "opensans"
+            ]
+          }
+        },
+        {
+          "gate_id": "margins",
+          "details": "Content margin below 0.5\" minimum (tightest side \u2248 0.47\", score=0.30).",
+          "raw_features": {
+            "sides": {
+              "left": 0.4723307094862196,
+              "right": 0.818481258978704,
+              "top": 0.7455757346447882,
+              "bottom": 0.7984869115053846
+            },
+            "min_side_inches": 0.472,
+            "below_minimum": true
+          }
+        }
+      ]
+    },
+    {
+      "filename": "Zeeshan Ali_Left Sidebar Picture Layout ats.pdf",
+      "path": "108 CVs\\ATS\\Zeeshan Ali_Left Sidebar Picture Layout ats.pdf",
+      "true_label": "ATS",
+      "predicted": "Non-ATS",
+      "structural_confidence": 0.495,
+      "failed_gate_ids": [
+        "visuals",
+        "contact_info",
+        "fonts",
+        "margins"
+      ],
+      "failed_hard_gate_ids": [
+        "visuals"
+      ],
+      "gates": [
+        {
+          "gate_id": "visuals",
+          "details": "Visual parsing risk: tables/grids.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": true,
+            "image_count": 0,
+            "image_details": []
+          }
+        },
+        {
+          "gate_id": "contact_info",
+          "details": "Missing phone in extractable text.",
+          "raw_features": {
+            "email_in_text_sample": true,
+            "phone_in_text_sample": false,
+            "email_spans": [
+              {
+                "text": "za3626239@gmail.com",
+                "y_ratio": 0.241,
+                "zone": "body"
+              }
+            ],
+            "phone_spans": [],
+            "body_zone_contact": true
+          }
+        },
+        {
+          "gate_id": "fonts",
+          "details": "Non web-safe body fonts ['firasans']; web-safe+size ratio 0%.",
+          "raw_features": {
+            "total_spans": 91,
+            "body_zone_spans": 66,
+            "sub_10pt_sizes": [
+              10.0
+            ],
+            "web_safe_ratio": 0.0,
+            "unsafe_families": [
+              "firasans"
+            ],
+            "artifact_unsafe_families": [],
+            "legitimate_unsafe_families": [
+              "firasans"
+            ]
+          }
+        },
+        {
+          "gate_id": "margins",
+          "details": "Content margin below 0.5\" minimum (tightest side \u2248 0.49\", score=0.30).",
+          "raw_features": {
+            "sides": {
+              "left": 0.48584362069444453,
+              "right": 1.3682409741411108,
+              "top": 1.9315486090986111,
+              "bottom": 1.0871168943736127
+            },
+            "min_side_inches": 0.486,
+            "below_minimum": true
+          }
+        }
+      ]
+    }
+  ],
+  "by_gate": [
+    {
+      "gate_id": "visuals",
+      "fn_count": 12,
+      "fn_fraction": 0.923,
+      "examples": [
+        {
+          "filename": "Amjad Ali_MultiPage Classic Layout.pdf",
+          "details": "Visual parsing risk: tables/grids.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": true,
+            "image_count": 0,
+            "image_details": []
+          }
+        },
+        {
+          "filename": "Business Development_Tabular Layout.pdf",
+          "details": "Visual parsing risk: tables/grids.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": true,
+            "image_count": 1,
+            "image_details": [
+              {
+                "area_pct": 0.63,
+                "position": "corner",
+                "overlaps_text": false
+              }
+            ]
+          }
+        },
+        {
+          "filename": "Core Competencies_MultiPage Classic Layout.pdf",
+          "details": "Visual parsing risk: tables/grids.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": true,
+            "image_count": 0,
+            "image_details": []
+          }
+        },
+        {
+          "filename": "Dr Farukh Ahmad_Tabular Layout.pdf",
+          "details": "Visual parsing risk: tables/grids.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": true,
+            "image_count": 1,
+            "image_details": [
+              {
+                "area_pct": 2.03,
+                "position": "center",
+                "overlaps_text": false
+              }
+            ]
+          }
+        },
+        {
+          "filename": "Qazi Junaid Ahmad_Tabular Layout ats.pdf",
+          "details": "Visual parsing risk: tables/grids, 5 embedded image(s)/graphics.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": true,
+            "image_count": 5,
+            "image_details": [
+              {
+                "area_pct": 96.16,
+                "position": "center",
+                "overlaps_text": true
+              },
+              {
+                "area_pct": 1.49,
+                "position": "other",
+                "overlaps_text": true
+              },
+              {
+                "area_pct": 1.13,
+                "position": "other",
+                "overlaps_text": true
+              }
+            ]
+          }
+        },
+        {
+          "filename": "Rai Muhammad Salman_Tabular Picture Layout ats.pdf",
+          "details": "Visual parsing risk: tables/grids.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": true,
+            "image_count": 1,
+            "image_details": [
+              {
+                "area_pct": 1.48,
+                "position": "corner",
+                "overlaps_text": false
+              }
+            ]
+          }
+        },
+        {
+          "filename": "Saamiya Siddiqui_MultiPage Classic Layout ats.pdf",
+          "details": "Visual parsing risk: tables/grids.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": false,
+            "image_count": 0,
+            "image_details": []
+          }
+        },
+        {
+          "filename": "Samra Ashraf_Tabular Picture Layout ats.pdf",
+          "details": "Visual parsing risk: tables/grids.",
+          "raw_features": {
+            "has_table": true,
+            "has_implicit_table": true,
+            "image_count": 1,
+            "image_details": [
+              {
+                "area_pct": 1.22,
+                "position": "corner",
+                "overlaps_text": false
+              }
+            ]
+          }
+        }
+      ],
+      "fonts_breakdown": null
+    },
+    {
+      "gate_id": "fonts",
+      "fn_count": 8,
+      "fn_fraction": 0.615,
+      "examples": [
+        {
+          "filename": "Amjad Ali_MultiPage Classic Layout.pdf",
+          "details": "Non web-safe body fonts ['alegreya']; web-safe+size ratio 0%.",
+          "raw_features": {
+            "total_spans": 124,
+            "body_zone_spans": 97,
+            "sub_10pt_sizes": [],
+            "web_safe_ratio": 0.0,
+            "unsafe_families": [
+              "alegreya"
+            ],
+            "artifact_unsafe_families": [],
+            "legitimate_unsafe_families": [
+              "alegreya"
+            ]
+          }
+        },
+        {
+          "filename": "Business Development_Tabular Layout.pdf",
+          "details": "Body-zone web-safe+size ratio 0%.",
+          "raw_features": {
+            "total_spans": 89,
+            "body_zone_spans": 0,
+            "sub_10pt_sizes": [],
+            "web_safe_ratio": 0.18,
+            "unsafe_families": [
+              "fira sans",
+              "fira sans,"
+            ],
+            "artifact_unsafe_families": [],
+            "legitimate_unsafe_families": [
+              "fira sans",
+              "fira sans,"
+            ]
+          }
+        },
+        {
+          "filename": "Qazi Junaid Ahmad_Tabular Layout ats.pdf",
+          "details": "Sub-10pt body-zone text ([7.6, 8.5, 9.0, 9.5]pt); web-safe+size ratio 24%.",
+          "raw_features": {
+            "total_spans": 185,
+            "body_zone_spans": 139,
+            "sub_10pt_sizes": [
+              7.6,
+              8.5,
+              9.0,
+              9.5,
+              10.0
+            ],
+            "web_safe_ratio": 1.0,
+            "unsafe_families": [],
+            "artifact_unsafe_families": [],
+            "legitimate_unsafe_families": []
+          }
+        },
+        {
+          "filename": "Samra Ashraf_Tabular Picture Layout ats.pdf",
+          "details": "Non web-safe body fonts ['ubuntu']; web-safe+size ratio 3%.",
+          "raw_features": {
+            "total_spans": 86,
+            "body_zone_spans": 66,
+            "sub_10pt_sizes": [],
+            "web_safe_ratio": 0.023,
+            "unsafe_families": [
+              "ubuntu"
+            ],
+            "artifact_unsafe_families": [],
+            "legitimate_unsafe_families": [
+              "ubuntu"
+            ]
+          }
+        },
+        {
+          "filename": "Sanjay Kumar_Tabular Picture Layout.pdf",
+          "details": "Sub-10pt body-zone text ([8.1, 9.4]pt); web-safe+size ratio 0%.",
+          "raw_features": {
+            "total_spans": 89,
+            "body_zone_spans": 78,
+            "sub_10pt_sizes": [
+              8.1,
+              9.4
+            ],
+            "web_safe_ratio": 0.0,
+            "unsafe_families": [
+              "type3 (5 0 r)",
+              "type3 (6 0 r)",
+              "type3 (7 0 r)",
+              "type3 (76 0 r)",
+              "type3 (77 0 r)",
+              "type3 (78 0 r)",
+              "type3 (79 0 r)",
+              "type3 (80 0 r)",
+              "type3 (81 0 r)",
+              "type3 (82 0 r)"
+            ],
+            "artifact_unsafe_families": [],
+            "legitimate_unsafe_families": [
+              "type3 (5 0 r)",
+              "type3 (6 0 r)",
+              "type3 (7 0 r)",
+              "type3 (76 0 r)",
+              "type3 (77 0 r)",
+              "type3 (78 0 r)",
+              "type3 (79 0 r)",
+              "type3 (80 0 r)",
+              "type3 (81 0 r)",
+              "type3 (82 0 r)"
+            ]
+          }
+        },
+        {
+          "filename": "Tanseer Haider_Left Sidebar Picture Layout ats.pdf",
+          "details": "Sub-10pt body-zone text ([9.0, 9.1]pt); web-safe+size ratio 0%.",
+          "raw_features": {
+            "total_spans": 63,
+            "body_zone_spans": 57,
+            "sub_10pt_sizes": [
+              9.0,
+              9.1,
+              10.0
+            ],
+            "web_safe_ratio": 0.0,
+            "unsafe_families": [
+              "poppins",
+              "poppins-semi"
+            ],
+            "artifact_unsafe_families": [],
+            "legitimate_unsafe_families": [
+              "poppins",
+              "poppins-semi"
+            ]
+          }
+        },
+        {
+          "filename": "Umar Hayat_Minimalist Single Column Layout ats.pdf",
+          "details": "Non web-safe body fonts ['opensans']; web-safe+size ratio 0%.",
+          "raw_features": {
+            "total_spans": 280,
+            "body_zone_spans": 216,
+            "sub_10pt_sizes": [
+              10.0
+            ],
+            "web_safe_ratio": 0.0,
+            "unsafe_families": [
+              "opensans"
+            ],
+            "artifact_unsafe_families": [],
+            "legitimate_unsafe_families": [
+              "opensans"
+            ]
+          }
+        },
+        {
+          "filename": "Zeeshan Ali_Left Sidebar Picture Layout ats.pdf",
+          "details": "Non web-safe body fonts ['firasans']; web-safe+size ratio 0%.",
+          "raw_features": {
+            "total_spans": 91,
+            "body_zone_spans": 66,
+            "sub_10pt_sizes": [
+              10.0
+            ],
+            "web_safe_ratio": 0.0,
+            "unsafe_families": [
+              "firasans"
+            ],
+            "artifact_unsafe_families": [],
+            "legitimate_unsafe_families": [
+              "firasans"
+            ]
+          }
+        }
+      ],
+      "fonts_breakdown": {
+        "artifact_subset_or_footer": 0,
+        "legitimate_non_standard": 7
+      }
+    },
+    {
+      "gate_id": "contact_info",
+      "fn_count": 6,
+      "fn_fraction": 0.462,
+      "examples": [
+        {
+          "filename": "Amjad Ali_MultiPage Classic Layout.pdf",
+          "details": "Missing email, phone in extractable text.",
+          "raw_features": {
+            "email_in_text_sample": false,
+            "phone_in_text_sample": false,
+            "email_spans": [],
+            "phone_spans": [],
+            "body_zone_contact": false
+          }
+        },
+        {
+          "filename": "Business Development_Tabular Layout.pdf",
+          "details": "Missing phone in extractable text.",
+          "raw_features": {
+            "email_in_text_sample": true,
+            "phone_in_text_sample": false,
+            "email_spans": [
+              {
+                "text": "taimoor13@icloud.com",
+                "y_ratio": 0.158,
+                "zone": "body"
+              }
+            ],
+            "phone_spans": [],
+            "body_zone_contact": true
+          }
+        },
+        {
+          "filename": "Sana Abbasi_Left Sidebar Layout.pdf",
+          "details": "Contact present in header/footer only (email=header, phone=header).",
+          "raw_features": {
+            "email_in_text_sample": true,
+            "phone_in_text_sample": true,
+            "email_spans": [
+              {
+                "text": "MA0025972@GMAIL.COM",
+                "y_ratio": 0.058,
+                "zone": "header"
+              }
+            ],
+            "phone_spans": [
+              {
+                "text": "0340-0483492",
+                "y_ratio": 0.038,
+                "zone": "header"
+              }
+            ],
+            "body_zone_contact": false
+          }
+        },
+        {
+          "filename": "Tanseer Haider_Left Sidebar Picture Layout ats.pdf",
+          "details": "Missing phone in extractable text.",
+          "raw_features": {
+            "email_in_text_sample": true,
+            "phone_in_text_sample": false,
+            "email_spans": [
+              {
+                "text": "tanseer74@gmail.com",
+                "y_ratio": 0.051,
+                "zone": "header"
+              }
+            ],
+            "phone_spans": [],
+            "body_zone_contact": false
+          }
+        },
+        {
+          "filename": "Umar Hayat_Minimalist Single Column Layout ats.pdf",
+          "details": "Missing email in extractable text.",
+          "raw_features": {
+            "email_in_text_sample": false,
+            "phone_in_text_sample": true,
+            "email_spans": [],
+            "phone_spans": [
+              {
+                "text": "0300-7027970",
+                "y_ratio": 0.12,
+                "zone": "body"
+              }
+            ],
+            "body_zone_contact": true
+          }
+        },
+        {
+          "filename": "Zeeshan Ali_Left Sidebar Picture Layout ats.pdf",
+          "details": "Missing phone in extractable text.",
+          "raw_features": {
+            "email_in_text_sample": true,
+            "phone_in_text_sample": false,
+            "email_spans": [
+              {
+                "text": "za3626239@gmail.com",
+                "y_ratio": 0.241,
+                "zone": "body"
+              }
+            ],
+            "phone_spans": [],
+            "body_zone_contact": true
+          }
+        }
+      ],
+      "fonts_breakdown": null
+    },
+    {
+      "gate_id": "margins",
+      "fn_count": 6,
+      "fn_fraction": 0.462,
+      "examples": [
+        {
+          "filename": "Saamiya Siddiqui_MultiPage Classic Layout ats.pdf",
+          "details": "Content margin below 0.5\" minimum (tightest side \u2248 0.19\", score=0.00).",
+          "raw_features": {
+            "sides": {
+              "left": 0.19,
+              "right": 0.592305555555555,
+              "top": 0.5243333333333327,
+              "bottom": 1.224333333333334
+            },
+            "min_side_inches": 0.19,
+            "below_minimum": true
+          }
+        },
+        {
+          "filename": "Samra Ashraf_Tabular Picture Layout ats.pdf",
+          "details": "Content margin below 0.5\" minimum (tightest side \u2248 0.33\", score=0.30).",
+          "raw_features": {
+            "sides": {
+              "left": 0.3340277777777778,
+              "right": 1.1616592386666662,
+              "top": 0.989282597222222,
+              "bottom": 1.4554951805555558
+            },
+            "min_side_inches": 0.334,
+            "below_minimum": true
+          }
+        },
+        {
+          "filename": "Sana Abbasi_Left Sidebar Layout.pdf",
+          "details": "Content margin below 0.5\" minimum (tightest side \u2248 0.49\", score=0.30).",
+          "raw_features": {
+            "sides": {
+              "left": 0.48666666666666664,
+              "right": 0.5466909722222226,
+              "top": 1.511772222222223,
+              "bottom": 1.7875333333333334
+            },
+            "min_side_inches": 0.487,
+            "below_minimum": true
+          }
+        },
+        {
+          "filename": "Tanseer Haider_Left Sidebar Picture Layout ats.pdf",
+          "details": "Content margin below 0.5\" minimum (tightest side \u2248 0.36\", score=0.30).",
+          "raw_features": {
+            "sides": {
+              "left": 0.3621504582437303,
+              "right": 1.3947626456696283,
+              "top": 1.4322250288482712,
+              "bottom": 1.4922532075450003
+            },
+            "min_side_inches": 0.362,
+            "below_minimum": true
+          }
+        },
+        {
+          "filename": "Umar Hayat_Minimalist Single Column Layout ats.pdf",
+          "details": "Content margin below 0.5\" minimum (tightest side \u2248 0.47\", score=0.30).",
+          "raw_features": {
+            "sides": {
+              "left": 0.4723307094862196,
+              "right": 0.818481258978704,
+              "top": 0.7455757346447882,
+              "bottom": 0.7984869115053846
+            },
+            "min_side_inches": 0.472,
+            "below_minimum": true
+          }
+        },
+        {
+          "filename": "Zeeshan Ali_Left Sidebar Picture Layout ats.pdf",
+          "details": "Content margin below 0.5\" minimum (tightest side \u2248 0.49\", score=0.30).",
+          "raw_features": {
+            "sides": {
+              "left": 0.48584362069444453,
+              "right": 1.3682409741411108,
+              "top": 1.9315486090986111,
+              "bottom": 1.0871168943736127
+            },
+            "min_side_inches": 0.486,
+            "below_minimum": true
+          }
+        }
+      ],
+      "fonts_breakdown": null
+    },
+    {
+      "gate_id": "anti_spam",
+      "fn_count": 4,
+      "fn_fraction": 0.308,
+      "examples": [
+        {
+          "filename": "Qazi Junaid Ahmad_Tabular Layout ats.pdf",
+          "details": "Near-white/hidden text spans in body (9, score=0.00).",
+          "raw_features": {
+            "near_white_span_count": 185,
+            "samples": [
+              {
+                "text": "1 / 3",
+                "color": 9083816,
+                "y_ratio": 0.953
+              },
+              {
+                "text": "QAZI JUNAID AHMAD",
+                "color": 1780298,
+                "y_ratio": 0.091
+              },
+              {
+                "text": "Program Coordinator | Digital Governance",
+                "color": 3046779,
+                "y_ratio": 0.123
+              },
+              {
+                "text": "Phone:",
+                "color": 1780298,
+                "y_ratio": 0.171
+              },
+              {
+                "text": "+92 312 0855 105",
+                "color": 4018015,
+                "y_ratio": 0.171
+              }
+            ]
+          }
+        },
+        {
+          "filename": "Rai Muhammad Salman_Tabular Picture Layout ats.pdf",
+          "details": "Near-white/hidden text spans in body (17, score=0.00).",
+          "raw_features": {
+            "near_white_span_count": 76,
+            "samples": [
+              {
+                "text": "Rai Muhammad Salman Habib Kharal, AHC",
+                "color": 16777215,
+                "y_ratio": 0.035
+              },
+              {
+                "text": "rmsalman13@gmail.com",
+                "color": 16777215,
+                "y_ratio": 0.1
+              },
+              {
+                "text": "(+92) 300-5858118",
+                "color": 16777215,
+                "y_ratio": 0.101
+              },
+              {
+                "text": "Islamabad / Rawalpindi",
+                "color": 16777215,
+                "y_ratio": 0.1
+              },
+              {
+                "text": "Corporate Commercial Law",
+                "color": 16777215,
+                "y_ratio": 0.438
+              }
+            ]
+          }
+        },
+        {
+          "filename": "Sanjay Kumar_Tabular Picture Layout.pdf",
+          "details": "Near-white/hidden text spans in body (4, score=0.40).",
+          "raw_features": {
+            "near_white_span_count": 89,
+            "samples": [
+              {
+                "text": "Sanjay Kumar",
+                "color": 16777215,
+                "y_ratio": 0.112
+              },
+              {
+                "text": "Experienced Banker with 14+ years of pro",
+                "color": 1976633,
+                "y_ratio": 0.243
+              },
+              {
+                "text": "customer relationship management, branch",
+                "color": 1976633,
+                "y_ratio": 0.263
+              },
+              {
+                "text": "achieve deposit mobilization targets, en",
+                "color": 1976633,
+                "y_ratio": 0.282
+              },
+              {
+                "text": "business development, risk assessment, a",
+                "color": 1976633,
+                "y_ratio": 0.301
+              }
+            ]
+          }
+        },
+        {
+          "filename": "Tanseer Haider_Left Sidebar Picture Layout ats.pdf",
+          "details": "Near-white/hidden text spans in body (7, score=0.00).",
+          "raw_features": {
+            "near_white_span_count": 41,
+            "samples": [
+              {
+                "text": "TANSEER HAIDER",
+                "color": 16777215,
+                "y_ratio": 0.054
+              },
+              {
+                "text": "+923425154454",
+                "color": 2565670,
+                "y_ratio": 0.026
+              },
+              {
+                "text": "tanseer74@gmail.com",
+                "color": 2565670,
+                "y_ratio": 0.051
+              },
+              {
+                "text": "Islamabad, Pakistan",
+                "color": 2565670,
+                "y_ratio": 0.076
+              },
+              {
+                "text": "Professional Experience",
+                "color": 16777215,
+                "y_ratio": 0.375
+              }
+            ]
+          }
+        }
+      ],
+      "fonts_breakdown": null
+    },
+    {
+      "gate_id": "bullets",
+      "fn_count": 1,
+      "fn_fraction": 0.077,
+      "examples": [
+        {
+          "filename": "Business Development_Tabular Layout.pdf",
+          "details": "Non-standard bullet glyphs detected (score=0.00). Examples: [\"'\u25cf'\"].",
+          "raw_features": {
+            "has_non_standard_bullets": true,
+            "examples": [
+              "'\u25cf'"
+            ]
+          }
+        }
+      ],
+      "fonts_breakdown": null
+    }
+  ]
+}

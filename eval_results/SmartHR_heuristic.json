@@ -1,0 +1,2865 @@
+{
+  "dataset": "SmartHR",
+  "mode": "heuristic",
+  "n_total": 100,
+  "n_ok": 100,
+  "n_errors": 0,
+  "elapsed_sec": 80.75,
+  "confusion_matrix_binary": {
+    "labels": [
+      "ATS",
+      "Non-ATS"
+    ],
+    "matrix": {
+      "ATS": {
+        "ATS": 16,
+        "Non-ATS": 34
+      },
+      "Non-ATS": {
+        "ATS": 3,
+        "Non-ATS": 47
+      }
+    },
+    "counts": {
+      "tp": 16,
+      "tn": 47,
+      "fp": 3,
+      "fn": 34,
+      "n": 100
+    },
+    "metrics": {
+      "accuracy": 0.63,
+      "precision_ats": 0.8421,
+      "recall_ats": 0.32,
+      "f1_ats": 0.4638,
+      "specificity_non_ats": 0.94
+    }
+  },
+  "verdict_by_true_label": {
+    "ATS": {
+      "ATS": 16,
+      "BORDERLINE": 28,
+      "NOT_ATS": 6
+    },
+    "Non-ATS": {
+      "BORDERLINE": 36,
+      "NOT_ATS": 11,
+      "ATS": 3
+    }
+  },
+  "errors": [],
+  "results": [
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_01_cv__1222_.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9821,
+        "font_count": 3,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects"
+        ],
+        "text_extraction_sample": "CHICAGO, IL 60614-5367\nLOREN@SHEVITZ.ORG\n(773) 665-1234 HOME\n(773) 368-3591 MOBILE\nLOREN SHEVITZ\n345 W. FULLERTON #2101\nEDUCATION\nUniversity of Chicago\n\uf0a7\nMaster\u2019s in Computer Science, August 2002\nCoursework includes: Advanced Databases, Web Programming, Advanced Java \nProgramming, Networking, IT Sec"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_02_cv__101_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 80,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 2.23,
+            "position": "corner",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 0.95,
+        "font_count": 3,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "E-mail id:sp725897@gmail.com\naa PASSPORT NO-M0824097              Z\n CURRICULAM VITAE\nSANDIP KUMAR PATEL                   ADDRESS: vill-ladhi bazaar  post-ladhi sarari\nMob. No. +919540020585                                                                via-goreyakothi,dist-siwan(bihar)\nCAREER OBJE"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_03_cv__2256_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 76,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 2.08,
+            "position": "other",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 0.9896,
+        "font_count": 3,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills"
+        ],
+        "text_extraction_sample": "Al Satwa, Dubai, UAE  \uf06c  Phone: 056 344 0350   \uf06c  jomar.herrera@yahoo.com\nWorked in different companies from 2005-2008 to consummate my skills and flair in different accounting fields.\nJomar B. Herrera\nAccounting Professional\nI consider myself a versatile, productive worker with a solid work ethic w"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_04_cv__4699_.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "CONSULTANT\nSummary\nIn-depth knowledge and understanding of numerous software packages and operating systems. Skilled in Database Administrator, Network\nAdministration, Web developer. Providing Customer and End-User Help Desk Support. Easily identify and resolve technical issues and concerns.\nExcelle"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_05_cv__1178_.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 3,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Education"
+        ],
+        "text_extraction_sample": "Business Phone:  724.465.2676\nBusiness Fax:  724.349.1830\nCRAIG C. McKIRGAN, DO \nCurriculum Vitae \nProfessional \nBusiness Address: \nCenter for Orthopaedics & Sports Medicine, P.C. \n119 Professional Center, Suite 307 \n1265 Wayne Avenue \nIndiana, Pennsylvania 15701 \nBusiness Web Page:  www.pacosm.com\n"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_06_cv__1820_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 74,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 1.7,
+            "position": "corner",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 0.9924,
+        "font_count": 4,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education"
+        ],
+        "text_extraction_sample": "samanta.animesh86@gmail.com\nBIO DATA \n\uf0a7 Name  \n:  \nANIMESH SAMNATA \n\uf0a7 Father\u2019s Name  \nDayamay Samanta \n\uf0a7 Date of Birth   \n28/04/1986 \n\uf0a7 Present Address \n6/25 Umakanta Sen Road, Dum Dum  \nKokata-700030 \n\uf0a7 Permanent Address   \nVillage- Renubarhm P.O- Sagarbarh,  \nP.S- Kolaghat, Dist- Purba Medinipur, "
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_07_cv__4093_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 77,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.994,
+        "font_count": 4,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Hbhardwaj1998@yahoo.com\nResume\nH e m a n t B h a r d w a j\n+91-8826433624\nBharat Vihar, Kakrola, \nNew Delhi -110078\nObjectives\nTo work for an organization where I can utilized my Experience & knowledge by which I \ncan improve my skill & be a live part of Organization to achieve the goal.\nEducation\n\uf0b7"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_08_cv__3105_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 74,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 3.16,
+            "position": "corner",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 0.9343,
+        "font_count": 4,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Summary"
+        ],
+        "text_extraction_sample": "E-mail: ra.jaleco@yahoo.com \u00a7 Phone:  +97158 882 6544\nRoy A. Jaleco Jr. \n440 The Centre Residence Al Muteena Deira Dubai, UAE \nEDUCATION \nBachelor of Science in Information Technology                                                2006 \u2014 2013 \nAdamson University \nSecondary                           "
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_09_cv__2512_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9918,
+        "font_count": 3,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Summary"
+        ],
+        "text_extraction_sample": "EMAIL ID:sr110553@gmail.com\nCURRICULAM VITAE \nROHIT KUMAR  \nI-255/9 Hari Nagar  \nJaitpur Badarpur  \nNew delhi-110044 \nContact- +91- 9716670087/8287328770 \nCarrier objective \nTo improve upon my skill in a professional, challenging & creative environment & use them in \nmain working stream of organizat"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_10_cv__640_.pdf",
+      "true_label": "ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 2,
+        "image_details": [
+          {
+            "area_pct": 0.5,
+            "position": "corner",
+            "overlaps_text": false
+          },
+          {
+            "area_pct": 0.29,
+            "position": "corner",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 0.978,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "jannatdeep1989@gmail.com\nMobile : 9726713342.9033162410\nDEEPAK KUMAR RAJENDRA ASARI\n103-GIRNAR SOCIETY  RAJPIPLA ROAD\nANKLESHWAR OPP KRISHNA PARK\nANKLESHWAR\nDIST BHARUCH (GUJ) 393002\nOBJECTIVE\nA Responsible & Challenging Position that will allow me to explore my abilities, Skills & sense of dedicati"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_11_cv__1337_.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Education",
+          "Summary"
+        ],
+        "text_extraction_sample": "Biology. , v.22, 1176-1182\n534-571\nEngineering in Medicine and Biology Society. Conf.). , v.1, 1718-1721\nEngineering in Medicine and Biology Society. Conf.). , v.1, 1726-1729\nv.103, 463-469\nBrain Mapping. , v.30, 452-461\nDaniel Yasumasa Takahashi \nCurriculum Vitae  \nJune/2013\n_______________________"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_12_cv__774_.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [],
+        "text_extraction_sample": "(814) 865-0194\nemail: das@cse.psu.edu\nChita R. Das\nDepartment of Computer Science and Engineering\nPennsylvania State University\n354F IST Building, University park, PA 16802\nURL: http://www.cse.psu.edu/\u223cdas/\nChita joined Penn State as an assistant professor in the Department of Electrical and Compute"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_13_cv__499_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 80,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 2.41,
+            "position": "corner",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 0.9645,
+        "font_count": 3,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Email: Vikalp4208@gmail.com\nLocal Address:-\nVaishali ,Ghaziabad\nPermanent Address:- \nVillage & Post \u2013 Hafizabad Via \u2013 \nSherkot, Tehsil \u2013 Dhampur  Distt. \u2013\nBijnor (U. P.)  India - 246747 \nResume\nVIKALP CHAUHAN\n Mob. No: +91-9412528242\n                   +91-7053746610\nCAREER OBJECTIVE\nTo work in a fi"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_14_cv__1226_.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "(617) 867-0263\ne-mail: lpintado@mit.edu\nLUIS BERNARDO PINTADO \n550 Columbus Ave. Apt. 7\nBoston, MA 02118\nEducation\n09/99 - 06/01\nMIT SLOAN SCHOOL OF MANAGEMENT\nCambridge, MA\nMaster's in Business Administration Class of 2001\n09/96 - 04/97\nITESM\nMexico City, MX\nExecutive Diploma in Telecommunications\n"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_15_cv__3154_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Summary"
+        ],
+        "text_extraction_sample": "Email- abhisheksharma268@gmail.com\nRESUME\nAbhishek Magotra\nH.no-632, sector-4, Channi Himmat,\nJammu (J&K)\nPh no.- 9622225172\nCAREER OBJECTIVE:-\nTo succeed in an environment of growth and excellence and earn a \njob which provides me job satisfaction and self development and help \nme achieve personal "
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_16_cv__2766_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 71,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 6,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Mail Id:   expochandru@gmail.com\nMuthugapatti, Namakkal - 637 405.\nCHANDRASEKAR M  \nMobile:  +91-9003323249      \n                  1-56, Pambalamman Kovil Street, \nOBJECTIVE: \nA talented and dedicated IT professional with diverse experience in database and data \nwarehousing for 2 years.  Looking fo"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_17_cv__2978_.pdf",
+      "true_label": "ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 3,
+        "image_details": [
+          {
+            "area_pct": 1.69,
+            "position": "corner",
+            "overlaps_text": false
+          },
+          {
+            "area_pct": 0.73,
+            "position": "other",
+            "overlaps_text": false
+          },
+          {
+            "area_pct": 100.0,
+            "position": "other",
+            "overlaps_text": true
+          }
+        ],
+        "reading_order_score": 1.0,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Projects",
+          "Certifications"
+        ],
+        "text_extraction_sample": "lchidambaram76@gmail.com\nChidambaram Lakshmanan\n+971 56 6358628\nI am engineering profession seeking for a job in field of Mechanical in\nproduction/Operation & Maintenance\nGood Team leader & team developer believes in system development\nand systems drives towards destination. \nProfessional Experience"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_18_cv__4441_.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary",
+          "Certifications"
+        ],
+        "text_extraction_sample": "practioner-clinical externship | college america phoenix | may 2013 160 hours clinical Provided a helping hand at a clinic facility\nPRESCHOOL TEACHER\nSummary\nShort term, to utilize skills as in the costumer service industry to prepare for my career in the future. Long term, to become\u00c2 an RN in pedia"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_19_cv__3554_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 71,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.944,
+        "font_count": 8,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills"
+        ],
+        "text_extraction_sample": "\uf02a: bipincores@gmail.com\nBIPIN KUMAR SINGH \nJharkhand , India \n\uf029: +91 \u2013 8018516300 \nBest time to call: Any time \nSkype Name: bipincores \nLinkedIn: https://in.linkedin.com/in/bipin-singh-1040bb20 \nTo obtain a position in an organization where my skills and experience will be an asset to help the compa"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_20_cv__2561_.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 3,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Summary"
+        ],
+        "text_extraction_sample": "gksingh65@yahoo.com\nCURRICULUM  - VITAE\n     GUDDU KUMAR SINGH\n                       Contact No.       00919936571417(India)\n             Email :\nPOSITION DESIRED:\nELECTRICAL FOREMAN\nObjectives:\nSeeking position as an Electrical Foreman to utilize my\nprogressive years of experience in repairing, ma"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_21_cv__506_.pdf",
+      "true_label": "ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 2,
+        "image_details": [
+          {
+            "area_pct": 1.41,
+            "position": "corner",
+            "overlaps_text": false
+          },
+          {
+            "area_pct": 100.0,
+            "position": "other",
+            "overlaps_text": true
+          }
+        ],
+        "reading_order_score": 1.0,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Jps175519@gmail.com\nCURRICULUM VITAE\nJITENDRA PRATAP SINGH\nCell: +91-8953037989, 9621862508, \nSeeking assignment in the field of Security \nCAREER OBJECTIVE \nBy the virtue of extensive experience of navy in the field of Security, Administration,\nDeployment of manpower, Public Relation, Intelligence &"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_22_cv__1257_.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9618,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education"
+        ],
+        "text_extraction_sample": "(617) 868-3549 / jennb@mit.edu\n1987-1991\n1994-1998\n1992-1993         WINDSURF BICYCLE WAREHOUSE\n1991-1992\nJENNIFER  BARKER \n4 Morrison Court\nCambridge, MA 02140\nEducation\n1998-present\nMASSACHUSETTS INSTITUTE OF TECHNOLOGY       \n Cambridge, MA\n\uf0b7MBA candidate, MIT Sloan School of Management, 2001\n- M"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_23_cv__3711_.pdf",
+      "true_label": "ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 2,
+        "image_details": [
+          {
+            "area_pct": 1.41,
+            "position": "corner",
+            "overlaps_text": false
+          },
+          {
+            "area_pct": 0.56,
+            "position": "other",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 1.0,
+        "font_count": 5,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "E-mail : dilshadalam08@gmail.com                                                                    +91 9934616618\nMOHAMMAD DILSHAD ALAM  \nProject & Commissioning Engineer (Automation) \nH-45, Millat Colony, Bari Road, \nGaya, Bihar, India                                                               "
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_24_cv__1404_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 77,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 4,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "EMAIL  -simiyuenock1990@gmail.com\nTel : 07250-787-59\nCURRICULUM VITAE \nPERSONAL DETAILS  \nNAME  - SIMIYU ENOCK WANGILA  \nID NO  \n - 30474150  \nMOBILE NO \n - 0708761565  \nP.O BOX \n - 2151 - 50200 BUNGOMA  \nRESIDENT \n - SIRISIA  \nCARRIER OBJECTIVES  \n- To be an agent of change and empowerment in the s"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_25_cv__1842_.pdf",
+      "true_label": "ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 2,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9735,
+        "font_count": 4,
+        "is_scanned": false,
+        "section_headers_found": [],
+        "text_extraction_sample": "E-MAIL ID : skgraphic28@gmail.com\nBIO - DATA\nPOST APPILIED FOR\nASSISTANT PLUMBER\nQUALIFICATION\n10+2 pass\nNATIONALITY\nINDIAN\nLANGUANGE KNOWN\nHINDI,  & ENGLISH\nMARITAL STATUS \nMARRIED\nRELIGION \nHINDU\nPARTICULARS AS PER PASSPORT\nNAME\nMR. SUNIL KUMAR \nFATHER\nS NAME\n\u0092S NAME\nSHRI. UMA SHANKAR PRASAD\nPASSP"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_26_cv__4391_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "BAKERY ENTREPRENEUR\nSummary\nComprehensive experience in manufacturing, reliability engineering and nuclear processing.\nExperience\nCompany Name City , State Bakery Entrepreneur 10/2011 to 08/2014\nEstablished and built a strong local cupcake store brand name through quality products, community.\ninvolv"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_27_cv__2339_.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "kamilsulthan@gmail.com\nRESUME\nAHAMED KAMIL SULTHAN.K\n+971 56 70 11 754\nCAREER OBJECTIVE:\nSeeking a career that is challenging, interesting, and giving me more opportunities to improve\nmyself continuously in order to enhance my skills and strengths to achieve the company\u2019s goals\nand objectives.\nWORK "
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_28_cv__1339_.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Education"
+        ],
+        "text_extraction_sample": "e-mail                 dtakahas@princeton.edu, takahashiyd@gmail.com\nTrends in Cognitive Sciences, v. 18, 543-553.\nJournal of Cognitive Neuroscience, v. 26, 1196-1207\nFrontiers in Neuroinformatics, doi: 10.3389/fninf.2014.00049\nNonlinearity, v. 27, 2281-2296.\nStatistics in Medicine, v. 33, 4949-4962"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_29_cv__4548_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "\u00c2 Has been maintaining a Secret level security clearance for over\u00c2 10 (2002-2012) years while dedicated to the United States Navy.\n\u00c2 Has been maintaining a Secret level security clearance for over 3 (2012-2016)\u00c2 years while employed for Huntington Ingalls Industries.\nOUTSIDE MACHINIST\nSummary\nI am r"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_30_cv__1076_.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9886,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills"
+        ],
+        "text_extraction_sample": "Office Phone:  724.465.2676\nID #0-491-940-3\nCurriculum Vitae \nJAGADEESHA SHETTY, MD \n1265 Wayne Avenue \n119 Professional Center, Suite 307 \nIndiana, PA 15701 \nPERSONAL DATA \nDate of Birth:  07 June 1961 \nBirth Place:  Manglore, India \nCitizenship:  United States \nHealth:  Excellent \nPROFESSIONAL PRA"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_31_cv__4175_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 80,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 1.72,
+            "position": "corner",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 0.9913,
+        "font_count": 3,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "E-mail: mehzans@gmail.com                     Contact:  +919673868476 /\n\uf0b7 College volleyball team player for 2 years 2011-2013 and an active participant in\nSHAIKH MEHZAN MOHAMMED\nCIVIL ENGINEER\nA/203, 1st floor, Prime Hermitage,\nMerces-Vaddem, Vasco-da-Gama, Goa, India-4037802\n+918208472987\nOBJECTIV"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_32_cv__4681_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects"
+        ],
+        "text_extraction_sample": "CONSULTANT\nCareer Overview\nA highly motivated techno-functional and business savvy professional desire to obtain a position as IT Manager/ IT Head with strong ISO 27001\n2005 Information Security knowledge & Network Administration, which will best utilize my managerial experience while allowing chall"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_33_cv__300_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9966,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Email: hejazulhaque@gmail.com\nName:  MD HEJAZUL HAQUE\nMob:    9709647625,\nPostAppliedFor: \nComputerTeacher,computeroperator\nC U R R I C U L U M V I T A E\nObjective\nPursue a professional life, in a highly motivated environment, \nwhere i can use my skills in overall development of the \norganization an"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_34_cv__1205_.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [],
+        "text_extraction_sample": "Juan Antonio AGUILAR-GARIB\nJuan Antonio AGUILAR-GARIB is a Full Time Professor at the Facultad de Ingenier\u00eda\nMec\u00e1nica y El\u00e9ctrica (FIME, School of Mechanical and Electrical Engineering) of the\nUniversidad Aut\u00f3noma de Nuevo Le\u00f3n (UANL) in the Graduate Program in Materials\nEngineering. He is a Mechani"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_35_cv__858_.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Education",
+          "Skills",
+          "Projects"
+        ],
+        "text_extraction_sample": "1/13/2014\n  Personal\n  Born in South Korea. Citizen of South Korea. Eligible for OPT after graduation. Interest in machine\nlearning, statistical application, and database management. Looking for full-time position after May\n2014.\n  Education\n2013.8 \u2013 2014.5\nRice University, Houston, TX, USA\n(Expecte"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_36_cv__961_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 3,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Skills"
+        ],
+        "text_extraction_sample": "Dr. Gururaj S Puranik is a highly experienced Trauma and Orthopaedic Surgeon. He has an \nexperience of 24 years in the field of Trauma and Orthopaedics both from India and UK. \u200bHe has \ndone basic and specialist surgical training in the UK. He is also available at Optima Arthritis \nClinic, Yeshwanthp"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_37_cv__4524_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary",
+          "Certifications"
+        ],
+        "text_extraction_sample": "INFORMATION TECHNOLOGY SPECIALIST\nSummary\nSecurity+ Certified LAN/WAN (T1, Frame Relay, TCP/IP) IAVA Routers/Firewalls/Switches/Wi-Fi/VPN Network and Information Systems\nDefense Level 1 and 2 Technical Support Cable Systems Installer/Maintainer Imaging/Base lining Current TS-SCI Clearance LOS Line o"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_38_cv__3752_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 80,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 1.0,
+            "position": "corner",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "EMAIL-deepaksiddharth53@gmail.com\nRESUME \nDEEPAK SIDDHARTH                                                                                                          \nVILL-SATHNI BALA KHERA ,POST-TERHA \nDISS-UNNAO \nPIN CODE-209863 \nUTTAR PRADESH \nCON-8756275998,7317714286 \nCAREER OBJECTIVE:           "
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_39_cv__1193_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 3,
+        "is_scanned": false,
+        "section_headers_found": [],
+        "text_extraction_sample": "Apr\u00e8s la conduite de la campagne nationale \u00ab Logements \u00bb en 2003-2005 qui a permis de\nmickael.derbez@cstb.fr\nd\u2019Ing\u00e9nieur du g\u00e9nie Sanitaire, promotion 2004-2005. Ecole des Hautes Etudes en Sant\u00e9 Publique.\nS\u00e9minaire Qualit\u00e9 de l\u2019air et sant\u00e9 de l\u2019enfant \u2013 18 f\u00e9vrier 2009 \u2013 APPA NPC \nPRESENTATION DE L"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_40_cv__4721_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects"
+        ],
+        "text_extraction_sample": "INFORMATION TECHNOLOGY PROVISIONING TECHNICIAN\nCareer Overview\nProcess driven, goal oriented, Information Security Leader with 5 years of IT and security experience. A self-motivated Governance manager that\nis adept at analyzing and remediating threat vectors on an enterprise level. Bolsters corpora"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_41_cv__1046_.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education"
+        ],
+        "text_extraction_sample": "617-497-8243\nwchu@mit.edu\nWILLIAM CHU\n295 Harvard Street #601\nCambridge, MA 02139\nEducation\nMIT SLOAN SCHOOL OF MANAGEMENT\nCambridge, MA\n1999 -\nMBA Candidate 2001, emphasis in New Product and Venture Development and Finance\n\uf0b7\nActivities: Venture Capital club, Media Tech club, $50K Competitor, Sloan "
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_42_cv__2848_.pdf",
+      "true_label": "ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9932,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "babluyadavme@gmail.com\nBablu Kumar Yadav\nVill- Siswa, P.O- Bankata Jagirdari, District- Gopalganj\nContact No: +91-9407592910\nOBJECTIVE\nSeeking for a career platform where I can utilize my technical knowledge and digital marketing skills for the growth\nof organization and enhance my learning skills i"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_43_cv__3310_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 74,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 0.84,
+            "position": "corner",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 0.9887,
+        "font_count": 5,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Email: divyank_singh@outlook.com, Linked in:in.linkedin.com/in/singhdivyank  Phone: (M) +91 9899456920\nCURRICULUM VITAE                                                                    \n                                                                                                    DIVYANK SING"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_44_cv__4401_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Windows PC and Server OS platforms through current, MS Office, MS SQL Server 2000-2008, UNIX, Linux, Internet Explorer,\nP\nDIRECTOR, INFORMATION SYSTEMS PACS ADMINISTRATOR/IS SYSTEMS ANALYST\nSummary\nI have developed a solid history of managing multiple projects and employees simultaneously while impl"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_45_cv__4761_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "PUBLIC RELATIONS/SOCIAL MEDIA MANAGEMENT\nSummary\nPublic Relations Manager with strong communications, event planning, media relations and social media experience within consumer brands. Solid\nexperience establishing excellent media contacts within the beauty, fashion, and technology industries. Stro"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_46_cv__1117_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 70,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 2.63,
+            "position": "other",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 1.0,
+        "font_count": 4,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Cellphone No: +968 90650094\nEmail: shobhith.rai@gmail.com\nResume \nShobhith Rai Budaloor  \nAddress: Near Labib Trading and Contracting L.L.C  \nMuscat, Oman \nCareer Objective  \nTo shape a career and to work with an organization providing challenging work \nenvironment to prove and enhance my skills, so"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_47_cv__3218_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 74,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 0.84,
+            "position": "corner",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 0.9887,
+        "font_count": 5,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Email: divyank_singh@outlook.com, Linked in:in.linkedin.com/in/singhdivyank  Phone: (M) +91 8375802026\nCURRICULUM VITAE                                                                    \n                                                                                                    DIVYANK SING"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_48_cv__577_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 77,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9751,
+        "font_count": 5,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Email Id: - shamshada0786@gmail.com\nSHAMSHAD ALI                                      \nHouse No. 35/15, Block-L\nSangam Vihar south delhi\nNew Delhi-110080\n Mobile No: +918750100430, 9560249771\nCARRER OBJECTIVE:\nTo work in position that offers more challenges, has scope for advancement and exploits\nmy"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_49_cv__4291_.pdf",
+      "true_label": "ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary",
+          "Certifications"
+        ],
+        "text_extraction_sample": "to their challenges through promotional products campaigns. 2006-2008 Oversaw day-to-day operations, including staff supervision,\nRN Registered Nurse American Red Cross 2006-2008\nDIRECTOR OF PUBLIC RELATIONS\nExecutive Profile\nCentene MARCOM resources and Development, promotion and personnel across C"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\ATS_50\\ats_50_cv__2236_.pdf",
+      "true_label": "ATS",
+      "verdict": "ATS",
+      "score": 94,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9934,
+        "font_count": 4,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "mohd.waseeem@gmail.com\nMohd. Waseem \nAddress: Flat No.4, 2nd Floor \nH. No.: 214, Vill- Munirka,  \nNew Delhi-110067 \nMob: +91-9899814643 \nBeing an honest, enthusiastic and dedicated professional who is always ready to deliver in \ntime every time. Possess abilities in evolving export backend support i"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_01_cv__2599_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 74,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 1.79,
+            "position": "corner",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 1.0,
+        "font_count": 4,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Email- shailesh1995@yahoo.com\nCURRICULUM VITAE\nSHAILESH  KUMAR\nPhone: +918602037198\nCAREER OBJECTIVE\nTo make a successful career by accepting different challenges and risks by\nemploying my skills and abilities, while being innovative, resourceful and\nflexible.\nRESPONSIBILTIES AND EXPERIENCE\n\uf0b7\nWorkin"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_02_cv__2220_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 77,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9941,
+        "font_count": 5,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects"
+        ],
+        "text_extraction_sample": "Email : ishtiaquekazmi36@gmail.com\n\uf0d8Member of the student council for year 2008-2009 as a Prefect.\n\uf0d8Event Coordinator in GNIX, the technical Society of GEI (2011-2012).\nPOST APPLIED\n  FOR\nTo learn and function effectively in an organization and to constantly upgrade my knowledge and \nskills and make"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_03_cv__2828_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 35,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 100.0,
+            "position": "center",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 1.0,
+        "font_count": 0,
+        "is_scanned": true,
+        "section_headers_found": [],
+        "text_extraction_sample": ""
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_04_cv__4236_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 71,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9926,
+        "font_count": 6,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Summary"
+        ],
+        "text_extraction_sample": "Email: sureshkumarhjp@rediffmail.com\nPunjab) in 2005-2009.\nWorked as Hub- Supervisor (Transshipment, Hajipur, Patna) in 2003-2005.\nWorked as Assistant in Booking and Delivery (NASIK) in 2000-2003.\nSuresh Kumar \nS/O Ishwar Singh\nVillage- Ladiywali\nPo-Devrala. Tehsil - Tosham \nDistt \u2013 Bhiwani, Haryana"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_05_cv__1755_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 76,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 1.45,
+            "position": "other",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 1.0,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "gulshanali888@gmail.co\nCURRICULUM - VITAE\nProfile  -\nAdministration/Store keeper \nCareer Objectives\n\u201cLooking for an entry in a world, highly professional organization with \nchallenging competitive environment, where I can use my knowledge base\nas well as personal attributes to achieve organization g"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_06_cv__4751_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.995,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Certifications"
+        ],
+        "text_extraction_sample": "TEACHER\nProfessional Background\nCertified Nursing Assistant with experience serving chronically ill patients, including assisting with daily living activities and household tasks. Patient\nand highly compassionate. skilled at wound care, mobility assistance and charting. Highly flexible and willing t"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_07_cv__3456_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 69,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 1.72,
+            "position": "corner",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 0.9964,
+        "font_count": 7,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "E-mail: majeed_ahmed94@yahoo.com\nContact: India: 0091 9866103692,\n.\n                                                                 MD. Majeed Ahmed\nHouse No: 3-9-91/6/1, Reddycolony, Hanamkonda Warangal 506001. \nSales & Marketing / Distributor Management /Channel & Retail\nManagement / Customer Rel"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_08_cv__1853_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience"
+        ],
+        "text_extraction_sample": "9619822115 \u2022 guru.patil79@gmail.com\nGuru Patil\nMumbai , India\nPersonal statement\nI want job in London main I request you pls call me I am driver from Mumbai in tab cab company uber \nand OLA company\nWork Experience\nDriver, Tab cab\n03/2016 - Present\nResponsibilities & Achievements\nQualifications\nMissi"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_09_cv__2161_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 71,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9846,
+        "font_count": 6,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Mobile : +966 572869008\nEmail : mdazharimam786@gmail.com\nMOHAMMAD AZHAR IMAM \nElectrical Engineer  \n  +91 9431474493 \nOBJECTIVE \nTo obtain a challenging and responsible position in a dynamic organization and to \nbe an integral part of growth oriented company, which helps me in broadening \nand enhanc"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_10_cv__3013_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Email  :- ravi15gz@gmail.com\nCURRICULUM VITAE\nRavi kumar\nVill- Babura,\nPost-madanahi \nDist-Ghazipur  (UP ),INDIA\nMo. 8563024234\n CAREER OBJECTIVE \n Seeking a position to utilize my skills and abilities in organization that \noffers professional growth while being resourceful, innovative and flexible."
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_11_cv__2354_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9861,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "E-MAIL : vraj19982@gmail.com\nRESUME\nV.RAJKUMAR\nNO:13,PILLAYAR KOVIL( ST)\nKARUNGALIKUPPAM (VIL) \nKILPENNATHUR (POST) \nTIRUVANNAMALAI-604601\nMOB: 9043270798\nEducation Qualification\nCourse\nInstitution\nBoard\nYear\nof\nPassing\nMarks (%)\nDME\nVignesh polytechnic\ncollege\nTiruvannamalai\nDote\n2016\n75.%5th \n10th"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_12_cv__2165_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 77,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.995,
+        "font_count": 4,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "pratyushbits@gmail.com\nCURRICULUM VITAE\nCareer Overview\n\uf076\nTotal 6 years experience in \u201cElectrical & Erection \nCommissioning fields\u201d in thermal power plants.\n4 years worked as a \u201cElectrical Foreman\u201d.\n2 Years worked as a \u201cSenior Electrician\u201d.\n        DETAILS OF ELECTRICAL FOREMAN EXPERIENCE\n\uf076Company: "
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_13_cv__1858_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 71,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9946,
+        "font_count": 6,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "ekramahmed92@gmail.com\nCURRICULUM VITAE \nEkram Ahmed  \nC-317, First Floor, Shaheen Bagh                                       \uf0288285032017 \nAbul Fazal enclave \u2013Part II Jamia Nagar                            \nNew Delhi \u2013 110025                                                            \nObjective  \nTo"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_14_cv__3952_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 60,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 5,
+        "image_details": [
+          {
+            "area_pct": 100.0,
+            "position": "other",
+            "overlaps_text": true
+          },
+          {
+            "area_pct": 100.0,
+            "position": "other",
+            "overlaps_text": true
+          },
+          {
+            "area_pct": 100.0,
+            "position": "other",
+            "overlaps_text": true
+          },
+          {
+            "area_pct": 100.0,
+            "position": "other",
+            "overlaps_text": true
+          },
+          {
+            "area_pct": 3.68,
+            "position": "center",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 0.9906,
+        "font_count": 3,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "sabiquehasan@gmail.com\nThree years diploma (polytechnic) Electrical in 2002-2005.\nSabique Hasan                                             \nMobile:  +91 7900182524, + 91 8084768292\nSkype id \u2013 Sabique Hasan \nI am a dynamic professional with a positive attitude. I believe that most of the\ntasks can b"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_15_cv__3166_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9964,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Summary"
+        ],
+        "text_extraction_sample": "Email-Id:Pradeep.yadav129@gmail.com\nPradeep Kumar\n            Mobile: +91-9136568517, 9211690009\nSynopsis\nDetail oriented Air-condition, Refrigeration and Electrician expert with wide employment\nbackground in India demonstrates strong communication skill and ability to establish relationship\nwith cl"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_16_cv__1653_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 71,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9625,
+        "font_count": 7,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "E-mail: Dipaktorjan@gmail.com\nCURRICULUM   VITAE                                                           \nDEEPAK KUMAR \n.  \nRESUME HIGHLIGHTS. \n   Currently Working with LX POWER ENGG. PVT. LTD. \n           As QUALITY AND PRODUCTION ENGINEER             \n  Bachelor of Technology (MECHANICAL). \n  W"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_17_cv__2163_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 71,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9951,
+        "font_count": 6,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "kalim.abdul175@gmail.com\n\u0096kalim.abdul175@gmail.com\nAbdul kalim                                                                                                               \nAddress- Abdul kalim                                                     \nHouse No. C-25                                      "
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_18_cv__1239_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 77,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 5,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills"
+        ],
+        "text_extraction_sample": "Email: Hussein_ masoud@hotmail.com\nHussein Masoud\nTel: (+965) 90004614                                     \nNationality: Jordanian\n               D.O.B: June6, 1979\nMarital Status: Single\n               Address: Al-Fintas , Block 2\n____________________________________________________________________"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_19_cv__4336_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "PUBLIC RELATIONS CONSULTANT\nSummary\nExperienced public relations, sales and marketing professional with expertise in the technology, financial, consumer and healthcare industries.\nHighlights\nGlobal marketing\nAccount management\nDirect marketing campaigns\nPublic relations expert\nQuality leadership\nMul"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_20_cv__4476_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "TEACHER\nSummary\nEnergetic with years experience in high-level executive support roles. Organized and professional. Dedicated and focused employee and manager\nwho excels at prioritizing, completing multiple tasks simultaneously and following through to achieve project goals. Adept at managing multipl"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_21_cv__2527_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 35,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 100.0,
+            "position": "center",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 1.0,
+        "font_count": 0,
+        "is_scanned": true,
+        "section_headers_found": [],
+        "text_extraction_sample": ""
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_22_cv__907_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 2,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9493,
+        "font_count": 3,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience"
+        ],
+        "text_extraction_sample": "Jill Crosby, Hairstylist \nI.A.T.S.E. 706 \nwww.cloutierremix.com/jillcrosby \n2632  La Cienega Avenue      Los Angeles, California 90034      310. 839. 8722      cloutierremix.com\nCELEBRITES \nAlan Cummings \nAlanis Morissette \nAlia Shawkat \nAlicia Silverstone \nAllison Janney \nAmanda Peet \nAmy Poehler \n"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_23_cv__4941_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 3,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Ryan Nelson\nF R E S H E R S O F T W A R E D E V E L O P E R \nExecutive Profile\nI consider myself a team player and ethics\nmaintainer. When it comes to coding I\nalways try to be be well informed about\nthe technology and its application. Would\nlike to join any firm as a software\ndeveloper in machine l"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_24_cv__3862_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9931,
+        "font_count": 3,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Summary"
+        ],
+        "text_extraction_sample": "Email Id- janm9113@gmail.com\nCURRICULUM-VITAE\nJan Mohammad\nAddress: Vill Kargahiya Shahpur Itai\nPost-Chamrupur,Utraula\nDist:- Balrampur, (U.P.) Pin 271609\nContact No.: -  9838493035\nCAREER OBJECTIVES:\nEDUCATIONAL QUALIFICATION:-\n\uf0b7\nPassed High School from U.P. Board in 2011 with \nPassed Intermediate "
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_25_cv__4942_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9927,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "STACEY BELARNY\nPROFILE\n Data Engineer who is experienced with Text\nAnalytics and Natural Language Processing. I have\nalso worked on Big Data Analytics using hadoop\nSKILLS\nMachine learning, Data science, PowerBI,\nData visualisation, Data Mining, Data\nModelling, Data Extraction, Text Analysis,\nNatural"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_26_cv__1190_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 5,
+        "image_details": [
+          {
+            "area_pct": 2.34,
+            "position": "corner",
+            "overlaps_text": false
+          },
+          {
+            "area_pct": 100.0,
+            "position": "other",
+            "overlaps_text": true
+          },
+          {
+            "area_pct": 100.0,
+            "position": "other",
+            "overlaps_text": true
+          },
+          {
+            "area_pct": 100.0,
+            "position": "other",
+            "overlaps_text": true
+          },
+          {
+            "area_pct": 1.41,
+            "position": "other",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 0.994,
+        "font_count": 4,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary",
+          "Certifications"
+        ],
+        "text_extraction_sample": "684 208 322\nbzerradi@gmail.com\n34 years old, Married\nRes Boughaz No 32 Mly Smail Tangier -\nMorocco\nMob: \n+212 \nEmail \n:\nSummary\nA professional Banker with more than nine years of experience in\nPremier & Retail Banking Industry.  A dynamic and driven\nManager with solid reputation and track record in "
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_27_cv__4987_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": true,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9924,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "HELENA PATRICKS\nF R E S H E R P Y T H O N D E V E L O P E R\nSKILLS\nData Analysis, Machine Learning,\nRegression Analysis, Time Series\nAnalysis, SQL, Base SAS, Python,\nNatural Language Processing, Text\nanalysis, Numpy, Pandas, Matplotlib,\nSeaborn, Statistical Analysis, NLTK,\nBERT, Transformers, Pytess"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_28_cv__932_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 77,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9899,
+        "font_count": 4,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "E-Mail ID. - ksiddhantrao@gmail.com\n:  ksiddhantrao@gmail.com\nRESUME \nOBJECTIVE \nTo pursue a challenging and growth oriented career in research that brings me to the forefront of \nchallenges, which makes ample use of my potentials for the welfare of my organization and \nhelps me to update myself to "
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_29_cv__2685_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 74,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 1.81,
+            "position": "corner",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 1.0,
+        "font_count": 5,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "E-Mail : rabiasantki54@gmail.com\nRAFIASAN MOHAMED R\n                                Mobile : 9578025405\nCAREER OBJECTIVE: \n\u201cI would like to be professional towards the organization and to work where my skills will\nbe useful, active to accept all challenges and work hard towards achieving goals of th"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_30_cv__3037_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 70,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 2.09,
+            "position": "other",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 1.0,
+        "font_count": 4,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Contact: +91-9827477776; Email: hnmanna@gmail.com\nDEAR SIR,\nI WANT TO A SUITABLE JOB ACCORDING TO MY PROFILE. MY PROFILE AS A HVAC ENGINEER / SECTION \nINCHARGE. EXPERIENCE MORE THAN 16 YEARS.\nMY RESUME ATTACHMENT BELOW HERE.\nTHANK YOU,\nREGARDS...\nH.N.MANNA\nMOB:+919827477776\nINDIA.\nC.G. 496001\n******"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_31_cv__4563_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "IT DIRECTOR\nAccomplishments\nCXA- 206-1 | Citrix XenApp 6.5 Basic Administration; IT Security Essentials; Spiceworks 101: Foundations & Lab Introduction to SQL\nMilitary UA Army, Ukraine Senior Sergeant.\nExperience\nIT Director \nAugust 2015 to Current Company Name \u00ef\u00bc\u200b City , State\nFormulate and deploy "
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_32_cv__741_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 77,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9894,
+        "font_count": 4,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Shefali.abs@gmail.com\nMarketing (2007-2009).\nSHEFALI KHURANA\nFlat\n#\n102,\nR.K.\nApartments\n+918130359000     \nSec\n-\n23\nPalam\nVihar\n+919050500015                                                               \nGurgaon, Haryana                                                          E-mail:\n            "
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_33_cv__1278_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 2,
+        "image_details": [
+          {
+            "area_pct": 100.0,
+            "position": "other",
+            "overlaps_text": true
+          },
+          {
+            "area_pct": 2.03,
+            "position": "corner",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 0.984,
+        "font_count": 3,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Email:  gautam.acchu13@gmail.com\nEmail                          : gautam.acchu13@gmail.com\nGAUTAM. PRDEEP KUMAR\n   Tel : +96897620084\nOBJECTIVE\nTo work in the most challenging position with an organization that \nprovides ample opportunities to learn and to contribute.\nEDUCATION\nCours\ne\nYEA\nR\nINSTITU"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_34_cv__3792_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 74,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 2.01,
+            "position": "corner",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 0.988,
+        "font_count": 4,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Email: aliasrafali@gmail.com\n`\n CURRICULUM VITAE \nASRAFALI.M (B.E. CIVIL ENGINEER) \nMobile No: +91- 8582946590\n        +91- 8479939912\nSkype Id : : aliasrafali\n CAREER OBJECTIVES:-   \nSeeking a challenging position in an organization where my personal talent is\nencouraged. I strongly believe in team"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_35_cv__4780_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "CONSULTANT\nProfessional Summary\nHigh-achieving management professional and effective consultant possessing excellent communication, organizational and analytical capabilities with\nabout 4 years of experience in devising innovative strategies and solutions to resolve complex business challenges. Adep"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_36_cv__3289_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 3,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Email:     pjoshi2509@gmail.com\nCURRICULUM\n     VITAE\nPRASHANT JOSHI                                                                                                                            \nAddress for Correspondence: \u2013\nH.no-2\nNear Manu Maharani Resort\nV/P.O- Dhikuli , Ramnagar\nDistt-Nainital\nUtt"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_37_cv__1778_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 54,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 25.92,
+            "position": "other",
+            "overlaps_text": true
+          }
+        ],
+        "reading_order_score": 0.9507,
+        "font_count": 10,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "rahilriyaz82@yahoo.co.in\nRAHIL RIYAZ\nAdd:\n H.No- 5, Street No. 2, Ghulam Mehboob Road, \n Hathi Khana, Bhopal M.P (INDIA).\nContact No:\n 9644751518             (INDIA),\n :\nEmail:\nOBJECTIVE\nTo be engaged with an organization where my Civil AutoCAD skills can be applied as part of a dynamic team \nthat w"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_38_cv__3784_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 69,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 4.06,
+            "position": "corner",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 0.9674,
+        "font_count": 6,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Skills",
+          "Projects",
+          "Summary",
+          "Certifications"
+        ],
+        "text_extraction_sample": "E- Mail: zahiddurrani786@gmail.com ~ zahiddurrani1985@gmail.com\nZAHID DURRANI \nMobile No.: +919661688001 \nSkype id: durrani449 \nPROFILE SUMMARY \n\uf0b7 \nB. E. in Electrical and Electronics with an experience of nearly 5 years including 3.5 years \ngulf experience in\uf020\nProject Coordination \nTesting & Inspec"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_39_cv__2562_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 80,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 1,
+        "image_details": [
+          {
+            "area_pct": 1.9,
+            "position": "corner",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 1.0,
+        "font_count": 3,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Email ID: nizammohideen.k@gmail.com\nEmail Id : sarfu29@gmail.com\nCURRICULUM VITAE\n                     NIZAM MOHIDEEN.K\n                                                                               No.48, New Mosque Street,\n                                                                           "
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_40_cv__1514_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "ATS",
+      "score": 100,
+      "pred_label": "ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": false,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9923,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "Email: kumar_ashish@aimt.ac.in\nASHISH KUMAR\nContact : +91-9654793756\nProfile Summary\n      MBA with specializing in Marketing and International business from Army\nInstitute of Management & Technology, Greater NOIDA, have experience in\nhandling & meeting clients to develop business and have positive "
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_41_cv__4688_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills"
+        ],
+        "text_extraction_sample": "FREELANCE IT CONSULTANT\nCareer Overview\nHighly skilled, results-driven Information Technology Specialist/Consultant with experience in business operations, infrastructure management,\nsoftware/hardware support, high/low end PC and Microsoft Server administration, and software development. Core Streng"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_42_cv__1864_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 2,
+        "image_details": [
+          {
+            "area_pct": 7.36,
+            "position": "other",
+            "overlaps_text": false
+          },
+          {
+            "area_pct": 100.0,
+            "position": "other",
+            "overlaps_text": true
+          }
+        ],
+        "reading_order_score": 1.0,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "E-mail:lakshmanandme98@gmail.com\nRESUME\nM.LAKSHMANAN\nContact No:9787952751\nCareer Objective:\nTo develop our organization based on my ability and capacity and to \nwork for the betterment of our company.\nEducational Qualification:\nQualificatio\nn\nName of the\ninstitution\nBoard/\nUniversity\nYear of\npassin"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_43_cv__4691_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "IT SUPPORT TECHNICIAN\nEducation\nBachelor of Science May 2014 William Woods University City , State GPA: GPA: 3.4\nManagement Information Systems GPA: 3.4\nSummary\nExperience in network/hardware/operating system troubleshooting, web page design, PC assembly, technical support,and customer service.\nAnal"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_44_cv__947_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 2,
+        "image_details": [
+          {
+            "area_pct": 1.07,
+            "position": "other",
+            "overlaps_text": false
+          },
+          {
+            "area_pct": 1.07,
+            "position": "other",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 1.0,
+        "font_count": 2,
+        "is_scanned": false,
+        "section_headers_found": [],
+        "text_extraction_sample": "CELEBRITIESAisha TylerAmanda PeetAmy SaccoArielle PytkaBethenny FrankelCallie ThorneCameron DiazCarmen ElectraCheryl HinesChristine TaylorClea DuvallConan O\u2019BrienCourtney LoveDakota FanningDaniel Day\n- Lewis\nDelta GoodremDemi MooreDiane Vo\nn Furstenberg\nElisbeth RohmElle FanningEllen BarkinEllen Pom"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_45_cv__1702_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 55,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 4,
+        "image_details": [
+          {
+            "area_pct": 0.08,
+            "position": "other",
+            "overlaps_text": false
+          },
+          {
+            "area_pct": 0.12,
+            "position": "other",
+            "overlaps_text": false
+          },
+          {
+            "area_pct": 0.08,
+            "position": "other",
+            "overlaps_text": false
+          },
+          {
+            "area_pct": 2.39,
+            "position": "corner",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 0.9478,
+        "font_count": 5,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "jerrinajith@live.com\nCAREER OBJECTIVE \nTo obtain a position that challenges me and provides me the opportunity to reach my full \npotential professionally and personally utilizing my abilities and an year of experience in \nyour organization that is progressive intellectually and technically and one i"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_46_cv__350_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 3,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Summary"
+        ],
+        "text_extraction_sample": "Mobile: +971 527309432\nEmail: shaham1991@gmail.com\nNovember 2013-2016\nB.Tech Electronic communication Engineering (2009-20013)\nHigher Secondary (2007-2009)\nS S L C(2005-2007)\nS.Shakul hameed\nElectronic communication Engineer \nDubai \u2013 UAE  \nObjective:\n Eager to bring my expertise to increase sales an"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_47_cv__2261_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 3,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "unmesh_thorat8121@rediffmail.com                                                   Cell : +91 9028809240\nMember of Inter-Zonal Softball team (2005-2006).\nUnmesh Ramesh Thorat\n                        12, Manik Apartment Sudarshan Nagar, Chinchwad. Pune - 411023.\nLooking for a challenging assignment a"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_48_cv__4536_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 83,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills"
+        ],
+        "text_extraction_sample": "TSO/FLOATER\nCareer Overview\nTo obtain a position to provide for my family after finishing my call of duty and term of service I indebted to my country with Honor and Pride\u00e2\u20ac\u00a6\nIT specialist versed in software administration and data communications.\nHighly skilled Personal Computer Support Technician "
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_49_cv__2898_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "BORDERLINE",
+      "score": 71,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 1,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 0,
+        "image_details": [],
+        "reading_order_score": 0.9464,
+        "font_count": 7,
+        "is_scanned": false,
+        "section_headers_found": [
+          "Experience",
+          "Education",
+          "Skills",
+          "Projects",
+          "Summary"
+        ],
+        "text_extraction_sample": "abu.muzaffar20@gmail.com\nCURRICULUM VITAE\nMD ABU MUZAFFAR.\nHP: +919262676759,\nAiming for a Sr. Engineer position in Construction project operations for Fabrication, Inspection and\nerection with a reputed organization, preferably in the mechanical industry.\nCareer Objective:-\n  A challenging position"
+      },
+      "error": null
+    },
+    {
+      "dataset": "SmartHR",
+      "path": "SmartHR\\Non_ATS_50\\nonats_50_cv__780_.pdf",
+      "true_label": "Non-ATS",
+      "verdict": "NOT_ATS",
+      "score": 46,
+      "pred_label": "Non-ATS",
+      "features": {
+        "column_count": 2,
+        "has_sidebar": false,
+        "has_table": true,
+        "image_count": 2,
+        "image_details": [
+          {
+            "area_pct": 1.1,
+            "position": "other",
+            "overlaps_text": false
+          },
+          {
+            "area_pct": 1.1,
+            "position": "other",
+            "overlaps_text": false
+          }
+        ],
+        "reading_order_score": 1.0,
+        "font_count": 1,
+        "is_scanned": false,
+        "section_headers_found": [],
+        "text_extraction_sample": "Sylvia Viau, Men\u2019s Grooming \nwww.cloutierremix.com/sylviaviau \n2632  La Cienega Avenue      Los Angeles, California 90034      310. 839. 8722      cloutierremix.com \nCELEBRITIES \nAdam Beach \nAdrian Brody \nAl Pacino \nAlan Alda \nAmanda Beard \nAmanda Peet \nAnna Paquin \nAnne Hathaway \nAshley Judd \nBeau "
+      },
+      "error": null
+    }
+  ]
+}

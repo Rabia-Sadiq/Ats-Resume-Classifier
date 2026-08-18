@@ -1,0 +1,26 @@
+Parseability False-Negative Audit (108-CV benchmark)
+=======================================================
+True-ATS resumes: 48
+False negatives (predicted Non-ATS): 13
+Recall on true-ATS: 72.9%
+
+Gate failure counts (sorted):
+  visuals: 12/13 FNs failed here
+  fonts: 8/13 FNs failed here
+    — 0 show subset/footer font artifacts; 7 show legitimate non-standard fonts
+  contact_info: 6/13 FNs failed here
+    — 2 have contact present but not in body zone
+  margins: 6/13 FNs failed here
+    — 6 have min margin < 0.5in
+  anti_spam: 4/13 FNs failed here
+  bullets: 1/13 FNs failed here
+
+Top co-failure patterns:
+  visuals: 2
+  anti_spam+fonts+visuals: 2
+  contact_info+fonts+margins+visuals: 2
+  contact_info+fonts+visuals: 1
+  bullets+contact_info+fonts+visuals: 1
+  anti_spam+visuals: 1
+  margins+visuals: 1
+  fonts+margins+visuals: 1

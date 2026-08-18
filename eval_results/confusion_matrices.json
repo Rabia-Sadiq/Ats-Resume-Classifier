@@ -1,0 +1,97 @@
+[
+  {
+    "dataset": "SmartHR",
+    "matrix": {
+      "ATS": {
+        "ATS": 0,
+        "Non-ATS": 50
+      },
+      "Non-ATS": {
+        "ATS": 0,
+        "Non-ATS": 50
+      }
+    },
+    "accuracy": 0.5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "n": 100,
+    "errors": 0
+  },
+  {
+    "dataset": "HuggingFace-Resume-PDFs",
+    "matrix": {
+      "ATS": {
+        "ATS": 0,
+        "Non-ATS": 50
+      },
+      "Non-ATS": {
+        "ATS": 0,
+        "Non-ATS": 50
+      }
+    },
+    "accuracy": 0.5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "n": 100,
+    "errors": 0
+  },
+  {
+    "dataset": "108-CVs",
+    "matrix": {
+      "ATS": {
+        "ATS": 34,
+        "Non-ATS": 16
+      },
+      "Non-ATS": {
+        "ATS": 3,
+        "Non-ATS": 54
+      }
+    },
+    "accuracy": 0.8224,
+    "precision": 0.9189,
+    "recall": 0.68,
+    "f1": 0.7816,
+    "n": 107,
+    "errors": 0
+  },
+  {
+    "dataset": "Combined-SmartHR+HF",
+    "matrix": {
+      "ATS": {
+        "ATS": 0,
+        "Non-ATS": 100
+      },
+      "Non-ATS": {
+        "ATS": 0,
+        "Non-ATS": 100
+      }
+    },
+    "accuracy": 0.5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "n": 200,
+    "errors": 0
+  },
+  {
+    "dataset": "Archive-converted-DOCX",
+    "matrix": {
+      "ATS": {
+        "ATS": 0,
+        "Non-ATS": 9
+      },
+      "Non-ATS": {
+        "ATS": 0,
+        "Non-ATS": 8
+      }
+    },
+    "accuracy": 0.4706,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "n": 17,
+    "errors": 0
+  }
+]

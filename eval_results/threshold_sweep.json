@@ -1,0 +1,1036 @@
+{
+  "current_threshold": 0.6,
+  "error_cost_ratio": 3.0,
+  "gap_analysis": {
+    "widest_gap": 0.188,
+    "suggested_midpoint_threshold": 0.515,
+    "hard_pass_ats_min": 0.345,
+    "hard_pass_ats_max": 0.955,
+    "hard_pass_non_ats_min": 0.4208,
+    "hard_pass_non_ats_max": 0.964,
+    "distributions_overlap": true,
+    "hard_pass_count": 42
+  },
+  "candidate_thresholds": [
+    {
+      "threshold": 0.4,
+      "tp": 32,
+      "tn": 50,
+      "fp": 9,
+      "fn": 16,
+      "accuracy": 0.7664,
+      "precision": 0.7805,
+      "recall": 0.6667,
+      "f1": 0.7191,
+      "weighted_cost": 43.0,
+      "error_cost_ratio": 3.0
+    },
+    {
+      "threshold": 0.45,
+      "tp": 32,
+      "tn": 51,
+      "fp": 8,
+      "fn": 16,
+      "accuracy": 0.7757,
+      "precision": 0.8,
+      "recall": 0.6667,
+      "f1": 0.7273,
+      "weighted_cost": 40.0,
+      "error_cost_ratio": 3.0
+    },
+    {
+      "threshold": 0.48,
+      "tp": 32,
+      "tn": 51,
+      "fp": 8,
+      "fn": 16,
+      "accuracy": 0.7757,
+      "precision": 0.8,
+      "recall": 0.6667,
+      "f1": 0.7273,
+      "weighted_cost": 40.0,
+      "error_cost_ratio": 3.0
+    },
+    {
+      "threshold": 0.5,
+      "tp": 32,
+      "tn": 51,
+      "fp": 8,
+      "fn": 16,
+      "accuracy": 0.7757,
+      "precision": 0.8,
+      "recall": 0.6667,
+      "f1": 0.7273,
+      "weighted_cost": 40.0,
+      "error_cost_ratio": 3.0
+    },
+    {
+      "threshold": 0.55,
+      "tp": 32,
+      "tn": 51,
+      "fp": 8,
+      "fn": 16,
+      "accuracy": 0.7757,
+      "precision": 0.8,
+      "recall": 0.6667,
+      "f1": 0.7273,
+      "weighted_cost": 40.0,
+      "error_cost_ratio": 3.0
+    },
+    {
+      "threshold": 0.6,
+      "tp": 32,
+      "tn": 54,
+      "fp": 5,
+      "fn": 16,
+      "accuracy": 0.8037,
+      "precision": 0.8649,
+      "recall": 0.6667,
+      "f1": 0.7529,
+      "weighted_cost": 31.0,
+      "error_cost_ratio": 3.0
+    },
+    {
+      "threshold": 0.65,
+      "tp": 26,
+      "tn": 55,
+      "fp": 4,
+      "fn": 22,
+      "accuracy": 0.757,
+      "precision": 0.8667,
+      "recall": 0.5417,
+      "f1": 0.6667,
+      "weighted_cost": 34.0,
+      "error_cost_ratio": 3.0
+    },
+    {
+      "threshold": 0.7,
+      "tp": 22,
+      "tn": 56,
+      "fp": 3,
+      "fn": 26,
+      "accuracy": 0.729,
+      "precision": 0.88,
+      "recall": 0.4583,
+      "f1": 0.6027,
+      "weighted_cost": 35.0,
+      "error_cost_ratio": 3.0
+    }
+  ],
+  "cost_minimizing_threshold": {
+    "threshold": 0.6,
+    "tp": 32,
+    "tn": 54,
+    "fp": 5,
+    "fn": 16,
+    "accuracy": 0.8037,
+    "precision": 0.8649,
+    "recall": 0.6667,
+    "f1": 0.7529,
+    "weighted_cost": 31.0,
+    "error_cost_ratio": 3.0
+  },
+  "records": [
+    {
+      "filename": "11_Supply_Chain_Manager_ATS_Classic.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.955,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "12_Paralegal_ATS_Modern.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.9363,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "13_Business_Analyst_ATS_Shaded.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.822,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "14_Civil_Engineer_ATS_Georgia.pdf",
+      "label": "ATS",
+      "hard_pass": false,
+      "confidence": 0.7992,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "15_Pharmacist_ATS_Contemporary.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.8006,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "Amjad Ali_MultiPage Classic Layout.pdf",
+      "label": "ATS",
+      "hard_pass": false,
+      "confidence": 0.555,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Asad Mehboob_ATS.pdf",
+      "label": "ATS",
+      "hard_pass": false,
+      "confidence": 0.785,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "Asghar Ali_ATS.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.7976,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "ATS_01_Accountant.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.755,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "ATS_02_Web_Developer.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.755,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "ATS_03_Electrical_Engineer.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.6425,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "ATS_04_Social_Worker.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.755,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "ATS_05_Veterinarian.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.6883,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "ATS_06_Event_Planner.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.755,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "ATS_07_Real_Estate_Agent.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.755,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "ATS_08_Journalist.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.62,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "ATS_09_Aerospace_Engineer.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.755,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "ATS_10_Research_Scientist.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.6217,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "ATS_11_Interior_Designer.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.755,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "ATS_12_Executive_Chef.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.6883,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "ATS_13_Physical_Therapist.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.6425,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "ATS_14_Insurance_Underwriter.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.755,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "ATS_15_Environmental_Scientist.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.6883,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "ATS_16_Network_Administrator.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.755,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "ATS_17_Technical_Writer.pdf",
+      "label": "ATS",
+      "hard_pass": false,
+      "confidence": 0.755,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "ATS_18_Management_Consultant.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.6425,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "ATS_19_Logistics_Coordinator.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.755,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "ATS_20_Dental_Hygienist.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.6883,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "Bakhtiar Ahmad_ATS.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.8018,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "Bhawesh Kumar_ATS.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.8256,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "Business Development_Tabular Layout.pdf",
+      "label": "ATS",
+      "hard_pass": false,
+      "confidence": 0.3883,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Chaudry Umair Tariq_ATS.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.6088,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "Core Competencies_MultiPage Classic Layout.pdf",
+      "label": "ATS",
+      "hard_pass": false,
+      "confidence": 0.955,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Dr Farukh Ahmad_Tabular Layout.pdf",
+      "label": "ATS",
+      "hard_pass": false,
+      "confidence": 0.8728,
+      "failed_hard_gate_ids": [
+        "layout",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Qazi Junaid Ahmad_Tabular Layout ats.pdf",
+      "label": "ATS",
+      "hard_pass": false,
+      "confidence": 0.6539,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Rai Muhammad Salman_Tabular Picture Layout ats.pdf",
+      "label": "ATS",
+      "hard_pass": false,
+      "confidence": 0.7229,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Saamiya Siddiqui_MultiPage Classic Layout ats.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.85,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "Samra Ashraf_Tabular Picture Layout ats.pdf",
+      "label": "ATS",
+      "hard_pass": false,
+      "confidence": 0.7011,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Sana Abbasi_Left Sidebar Layout.pdf",
+      "label": "ATS",
+      "hard_pass": false,
+      "confidence": 0.7469,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Sanjay Kumar_Tabular Picture Layout.pdf",
+      "label": "ATS",
+      "hard_pass": false,
+      "confidence": 0.6875,
+      "failed_hard_gate_ids": [
+        "layout",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Saqib Ali Khan_MultiPage Picture Layout.pdf",
+      "label": "ATS",
+      "hard_pass": false,
+      "confidence": 0.5717,
+      "failed_hard_gate_ids": [
+        "layout",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Syed Aneeq Shah_ATS.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.8121,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "Syed Aneeq Shah_Tabular Layout.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.855,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "Tanseer Haider_Left Sidebar Picture Layout ats.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.345,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "To The Organization's Legal Initiatives_Left Sidebar Layout.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.955,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "Umar Hayat_Minimalist Single Column Layout ats.pdf",
+      "label": "ATS",
+      "hard_pass": false,
+      "confidence": 0.495,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Zain ul Abdin_ATS.pdf",
+      "label": "ATS",
+      "hard_pass": true,
+      "confidence": 0.8006,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "Zeeshan Ali_Left Sidebar Picture Layout ats.pdf",
+      "label": "ATS",
+      "hard_pass": false,
+      "confidence": 0.495,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Aleem Khan_Left Sidebar Picture Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.5,
+      "failed_hard_gate_ids": [
+        "layout",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Ali Irtiza_MultiPage Classic Layout not-ats.pdf",
+      "label": "Non-ATS",
+      "hard_pass": true,
+      "confidence": 0.94,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "Asad Khalid_Left Sidebar Picture Layout non-ats.pdf",
+      "label": "Non-ATS",
+      "hard_pass": true,
+      "confidence": 0.4208,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "Asad Mehboob_Right Sidebar Picture Layout non-ats.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.955,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Asghar Ali_Left Sidebar Picture Layout non-ats.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.7996,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Asif Karim_Right Sidebar Picture Layout non-ats.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.8046,
+      "failed_hard_gate_ids": [
+        "layout",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Asifa Hameed_Right Sidebar Picture Layout non-ats.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.6772,
+      "failed_hard_gate_ids": [
+        "layout",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Ayaz Khan_Tabular Picture Layout non ats.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.8629,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Bakhtiar Ahmad_Tabular Layout non-ats.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.895,
+      "failed_hard_gate_ids": [
+        "layout",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Beena Naz Yousafzai_Left Sidebar Picture Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.695,
+      "failed_hard_gate_ids": [
+        "layout",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Bhawesh Kumar_Left Sidebar Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.7618,
+      "failed_hard_gate_ids": [
+        "layout",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Ch. Amjad Masood_Tabular Picture Layout non-ats.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.6171,
+      "failed_hard_gate_ids": [
+        "layout",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Ch. Nouman Majeed_Left Sidebar Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.8023,
+      "failed_hard_gate_ids": [
+        "layout",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Chaudry Umair Tariq_Left Sidebar Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.3552,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "Chichawatni_Tabular Layout non-ats.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.6463,
+      "failed_hard_gate_ids": [
+        "layout",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Development Sectors_Tabular Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.5774,
+      "failed_hard_gate_ids": [
+        "layout",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Dr Hammad Ejaz Khan_Tabular Layout non-ats.pdf",
+      "label": "Non-ATS",
+      "hard_pass": true,
+      "confidence": 0.7,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "Dr Zahoor Ali_Tabular Picture Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.6,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Malik Muhammad Shafi_Tabular Picture Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.645,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "NonATS_01_Mobile_Developer.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.6283,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "NonATS_02_Biomedical_Engineer.pdf",
+      "label": "Non-ATS",
+      "hard_pass": true,
+      "confidence": 0.5617,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "NonATS_03_Fashion_Designer.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.5617,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "NonATS_04_Investment_Analyst.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.5617,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "NonATS_05_Music_Producer.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.5617,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "NonATS_06_Occupational_Therapist.pdf",
+      "label": "Non-ATS",
+      "hard_pass": true,
+      "confidence": 0.6283,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "NonATS_07_Video_Editor.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.5617,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "NonATS_08_Urban_Planner.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.5617,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "NonATS_09_ML_Engineer.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.5617,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "NonATS_10_Brand_Manager.pdf",
+      "label": "Non-ATS",
+      "hard_pass": true,
+      "confidence": 0.5617,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "NonATS_11_Flight_Attendant.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.5617,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "NonATS_12_Game_Designer.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.5617,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "NonATS_13_Psychologist.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.5617,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "NonATS_14_Sustainability_Consultant.pdf",
+      "label": "Non-ATS",
+      "hard_pass": true,
+      "confidence": 0.5617,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "NonATS_15_Sound_Engineer.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.5617,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "NonATS_16_Blockchain_Developer.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.5617,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "NonATS_17_Nutritionist.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.5617,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "NonATS_18_Film_Director.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.5617,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "NonATS_19_Robotics_Engineer.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.5617,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "NonATS_20_PR_Specialist.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.5617,
+      "failed_hard_gate_ids": [
+        "layout"
+      ]
+    },
+    {
+      "filename": "Riaz Ahmad Virk_Left Sidebar Picture Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.6366,
+      "failed_hard_gate_ids": [
+        "layout",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Sajeel Ahsan_Tabular Picture Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.695,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Sami Ullah Shah_Tabular Picture Layout non-ats.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.8,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Samiullah_Right Sidebar Picture Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.545,
+      "failed_hard_gate_ids": [
+        "layout",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Scanned Gmail Resume_Tabular Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.4,
+      "failed_hard_gate_ids": [
+        "file_format",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Shahbaz Muhammad Alvi_MultiPage Classic Layout non-ats.pdf",
+      "label": "Non-ATS",
+      "hard_pass": true,
+      "confidence": 0.964,
+      "failed_hard_gate_ids": []
+    },
+    {
+      "filename": "Sharif_Left Sidebar Picture Layout non-ats.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.655,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Shoket Ali_Tabular Picture Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.6498,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Sobia Fatima_Tabular Picture Layout non-ats.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.952,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Syed Hurr Ali Shah_Right Sidebar Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.8823,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Unknown Candidate_Left Sidebar Picture Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.25,
+      "failed_hard_gate_ids": [
+        "file_format",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Unknown Candidate_Tabular Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.25,
+      "failed_hard_gate_ids": [
+        "file_format",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Unknown Candidate_Tabular Layout_2.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.4,
+      "failed_hard_gate_ids": [
+        "file_format",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Unknown Candidate_Tabular Picture Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.5851,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Unknown Candidate_Three Column Picture Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.4,
+      "failed_hard_gate_ids": [
+        "file_format",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Usama Shafiq_Left Sidebar Picture Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.7679,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Waqas Ajmal_Left Sidebar Picture Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.4221,
+      "failed_hard_gate_ids": [
+        "layout",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Waqas Hussain_Left Sidebar Picture Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.25,
+      "failed_hard_gate_ids": [
+        "file_format",
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Younas Amin_Right Sidebar Picture Layout.pdf",
+      "label": "Non-ATS",
+      "hard_pass": false,
+      "confidence": 0.45,
+      "failed_hard_gate_ids": [
+        "visuals"
+      ]
+    },
+    {
+      "filename": "Zain ul Abdin_Tabular Layout non-ats.pdf",
+      "label": "Non-ATS",
+      "hard_pass": true,
+      "confidence": 0.6833,
+      "failed_hard_gate_ids": []
+    }
+  ]
+}
